@@ -634,7 +634,12 @@
     "preparationTime": 20,
     "calories": 95,
     "suitableAgeInMonths": 11,
-    "allergicIngredients": [],
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      }
+    ],
     "instructions": [
       {
         "tr": "Şehriyeyi yumuşayana kadar haşlayın.",
@@ -932,6 +937,10 @@
       {
         "tr": "süt ürünü",
         "en": "dairy"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -1026,7 +1035,12 @@
     "preparationTime": 25,
     "calories": 110,
     "suitableAgeInMonths": 13,
-    "allergicIngredients": [],
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      }
+    ],
     "instructions": [
       {
         "tr": "Bulguru suyla iyice yumuşatın.",
@@ -1123,6 +1137,14 @@
       {
         "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -1314,6 +1336,10 @@
       {
         "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [

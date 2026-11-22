@@ -134,6 +134,10 @@
       {
         "tr": "süt",
         "en": "milk"
+      },
+      {
+        "tr": "çilek",
+        "en": "strawberry"
       }
     ],
     "instructions": [
@@ -691,6 +695,10 @@
       {
         "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [

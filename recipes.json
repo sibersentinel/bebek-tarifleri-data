@@ -1571,6 +1571,10 @@
       {
         "tr": "buğday",
         "en": "wheat"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -2056,6 +2060,10 @@
       {
         "tr": "ceviz",
         "en": "walnut"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -2405,6 +2413,10 @@
       {
         "tr": "irmik",
         "en": "semolina"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -2719,6 +2731,10 @@
       {
         "tr": "süt",
         "en": "milk"
+      },
+      {
+        "tr": "çilek",
+        "en": "strawberry"
       }
     ],
     "instructions": [
@@ -3331,6 +3347,10 @@
       {
         "tr": "irmik",
         "en": "semolina"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -3414,6 +3434,10 @@
       {
         "tr": "yulaf",
         "en": "oats"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -3538,6 +3562,10 @@
       {
         "tr": "bulgur",
         "en": "bulgur"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -3781,6 +3809,10 @@
       {
         "tr": "peynir",
         "en": "cheese"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -3845,6 +3877,10 @@
       {
         "tr": "irmik",
         "en": "semolina"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -4994,6 +5030,10 @@
       {
         "tr": "irmik",
         "en": "semolina"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -5123,6 +5163,10 @@
       {
         "tr": "bulgur",
         "en": "bulgur"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -6053,6 +6097,10 @@
       {
         "tr": "irmik",
         "en": "semolina"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -6158,6 +6206,10 @@
       {
         "tr": "irmik",
         "en": "semolina"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -6493,6 +6545,10 @@
       {
         "tr": "yoğurt",
         "en": "yogurt"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -6977,6 +7033,10 @@
       {
         "tr": "yoğurt",
         "en": "yogurt"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -7421,6 +7481,10 @@
       {
         "tr": "yoğurt",
         "en": "yogurt"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -7482,6 +7546,10 @@
       {
         "tr": "tavuk",
         "en": "chicken"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -7547,6 +7615,10 @@
       {
         "tr": "buğday",
         "en": "wheat"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [

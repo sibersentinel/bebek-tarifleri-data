@@ -164,6 +164,10 @@
       {
         "tr": "yoğurt",
         "en": "yogurt"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -894,6 +898,10 @@
       {
         "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -1087,6 +1095,10 @@
       {
         "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -1189,6 +1201,10 @@
       {
         "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [

@@ -591,6 +591,10 @@
       {
         "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -687,8 +691,8 @@
     "suitableAgeInMonths": 15,
     "allergicIngredients": [
       {
-        "tr": "yok",
-        "en": "none"
+        "tr": "domates",
+        "en": "tomato"
       }
     ],
     "instructions": [
@@ -968,6 +972,10 @@
       {
         "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -1232,6 +1240,10 @@
       {
         "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [

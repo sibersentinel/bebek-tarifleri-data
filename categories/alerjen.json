@@ -676,6 +676,10 @@
       {
         "tr": "Gluten",
         "en": "Gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -982,6 +986,10 @@
       {
         "tr": "Süt ürünleri",
         "en": "Milk"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -1277,6 +1285,10 @@
       {
         "tr": "Süt ürünleri",
         "en": "Milk"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -1383,6 +1395,10 @@
       {
         "tr": "Gluten",
         "en": "Gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [

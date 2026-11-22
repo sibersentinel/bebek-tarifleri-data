@@ -226,6 +226,10 @@
       {
         "tr": "irmik",
         "en": "semolina"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -331,6 +335,10 @@
       {
         "tr": "irmik",
         "en": "semolina"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -609,6 +617,10 @@
       {
         "tr": "süt ürünü",
         "en": "dairy"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -913,6 +925,10 @@
       {
         "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -1112,6 +1128,10 @@
       {
         "tr": "süt ürünü",
         "en": "dairy"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -1324,6 +1344,10 @@
       {
         "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [

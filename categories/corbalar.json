@@ -113,6 +113,10 @@
       {
         "tr": "yoğurt",
         "en": "yogurt"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -174,6 +178,10 @@
       {
         "tr": "tavuk",
         "en": "chicken"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -239,6 +247,10 @@
       {
         "tr": "buğday",
         "en": "wheat"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [

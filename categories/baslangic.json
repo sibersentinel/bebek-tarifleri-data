@@ -1260,7 +1260,12 @@
     "preparationTime": 30,
     "calories": 120,
     "suitableAgeInMonths": 9,
-    "allergicIngredients": [],
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      }
+    ],
     "instructions": [
       {
         "tr": "Hindi kıymasını çok küçük minik köfteler halinde şekillendirin.",

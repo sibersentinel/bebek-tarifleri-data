@@ -775,7 +775,7 @@
     "suitableAgeInMonths": 10,
     "allergicIngredients": [
       {
-        "tr": "glüten",
+        "tr": "gluten",
         "en": "gluten"
       }
     ],
@@ -862,7 +862,7 @@
         "en": "egg"
       },
       {
-        "tr": "glüten",
+        "tr": "gluten",
         "en": "gluten"
       }
     ],
@@ -1233,8 +1233,12 @@
         "en": "milk"
       },
       {
-        "tr": "glüten",
+        "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -1331,8 +1335,12 @@
     "suitableAgeInMonths": 8,
     "allergicIngredients": [
       {
-        "tr": "glüten",
+        "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -1492,7 +1500,7 @@
     "suitableAgeInMonths": 17,
     "allergicIngredients": [
       {
-        "tr": "glüten",
+        "tr": "gluten",
         "en": "gluten"
       }
     ],
@@ -1590,8 +1598,12 @@
     "suitableAgeInMonths": 18,
     "allergicIngredients": [
       {
-        "tr": "glüten",
+        "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -1688,8 +1700,12 @@
     "suitableAgeInMonths": 15,
     "allergicIngredients": [
       {
-        "tr": "glüten",
+        "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -2005,7 +2021,7 @@
     "suitableAgeInMonths": 8,
     "allergicIngredients": [
       {
-        "tr": "glüten izi olabilir",
+        "tr": "gluten izi olabilir",
         "en": "may contain gluten traces"
       }
     ],
@@ -2166,8 +2182,12 @@
     "suitableAgeInMonths": 13,
     "allergicIngredients": [
       {
-        "tr": "glüten",
+        "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -2483,8 +2503,12 @@
     "suitableAgeInMonths": 10,
     "allergicIngredients": [
       {
-        "tr": "glüten",
+        "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -2566,8 +2590,12 @@
     "suitableAgeInMonths": 7,
     "allergicIngredients": [
       {
-        "tr": "glüten",
+        "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [

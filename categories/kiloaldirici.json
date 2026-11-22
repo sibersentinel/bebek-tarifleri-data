@@ -68,6 +68,10 @@
       {
         "tr": "ceviz",
         "en": "walnut"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -132,6 +136,10 @@
       {
         "tr": "irmik",
         "en": "semolina"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -196,6 +204,10 @@
       {
         "tr": "tereyağı",
         "en": "butter"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -387,6 +399,14 @@
       {
         "tr": "tahin",
         "en": "tahini"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "susam",
+        "en": "sesame"
       }
     ],
     "instructions": [
@@ -518,6 +538,10 @@
       {
         "tr": "yoğurt",
         "en": "yogurt"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -816,6 +840,10 @@
       {
         "tr": "süt",
         "en": "milk"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -1028,6 +1056,10 @@
       {
         "tr": "hindi",
         "en": "turkey"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -1236,6 +1268,10 @@
       {
         "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -1448,6 +1484,14 @@
       {
         "tr": "dana eti",
         "en": "beef"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "domates",
+        "en": "tomato"
       }
     ],
     "instructions": [
@@ -1660,6 +1704,10 @@
       {
         "tr": "tavuk",
         "en": "chicken"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -2182,6 +2230,14 @@
       {
         "tr": "yoğurt",
         "en": "yogurt"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -2496,6 +2552,10 @@
       {
         "tr": "dana eti",
         "en": "beef"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -2840,6 +2900,10 @@
       {
         "tr": "Gluten (şehriye)",
         "en": "Gluten (orzo)"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -3871,6 +3935,10 @@
       {
         "tr": "Gluten (şehriye)",
         "en": "Gluten (orzo)"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -3992,6 +4060,10 @@
       {
         "tr": "Gluten",
         "en": "Gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [

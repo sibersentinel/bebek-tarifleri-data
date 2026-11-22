@@ -445,6 +445,10 @@
       {
         "tr": "süt ürünü",
         "en": "dairy"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -610,6 +614,14 @@
       {
         "tr": "süt ürünü",
         "en": "dairy"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -693,6 +705,10 @@
       {
         "tr": "gluten",
         "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
       }
     ],
     "instructions": [
@@ -776,6 +792,10 @@
       {
         "tr": "süt ürünü",
         "en": "dairy"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -1093,6 +1113,10 @@
       {
         "tr": "süt ürünü",
         "en": "dairy"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
