@@ -937,5 +937,675 @@
       }
     ],
     "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/meyve%2Fmeyve_016_1785311073971_1200x675.webp?alt=media&token=8a0a5f4b-13e3-431b-8b1d-fbbc6116afc1"
+  },
+  {
+    "id": "meyve_017",
+    "title": {
+      "tr": "Fırınlanmış Kiraz Püresi",
+      "en": "Baked Cherry Purée"
+    },
+    "description": {
+      "tr": "Kirazlar yumuşayıp ipeksi bir püreye dönüşür.",
+      "en": "Cherries soften into a silky purée."
+    },
+    "category": 3,
+    "ingredients": [
+      {
+        "amount": 120,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "kiraz",
+          "en": "cherry"
+        },
+        "shoppingLabel": {
+          "tr": "çekirdeksiz kiraz",
+          "en": "pitted cherries"
+        }
+      },
+      {
+        "amount": 30,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "içme suyu",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 15,
+    "calories": 52,
+    "suitableAgeInMonths": 15,
+    "allergicIngredients": [],
+    "instructions": [
+      {
+        "tr": "Kirazların çekirdeklerini çıkarın ve ikiye bölün.",
+        "en": "Remove the pits and halve the cherries."
+      },
+      {
+        "tr": "Fırında kısa süre yumuşatın.",
+        "en": "Bake briefly until soft."
+      },
+      {
+        "tr": "Gerekirse su ekleyip ezerek pürüzsüzleştirin.",
+        "en": "Add water if needed and mash until smooth."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/meyve%2Fmeyve_017_1797590736141_1200x675.webp?alt=media&token=528b2fa7-7515-4934-b1ed-ac5d3726325a"
+  },
+  {
+    "id": "meyve_018",
+    "title": {
+      "tr": "Mandalinalı İpeksi Krem",
+      "en": "Silky Mandarin Cream"
+    },
+    "description": {
+      "tr": "Mandalina kısa süre pişirilip yumuşak bir dokuya getirilir.",
+      "en": "Mandarin is gently cooked into a soft texture."
+    },
+    "category": 3,
+    "ingredients": [
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "adet",
+          "en": "pcs"
+        },
+        "baseName": {
+          "tr": "mandalina",
+          "en": "mandarin"
+        },
+        "shoppingLabel": {
+          "tr": "mandalina",
+          "en": "mandarins"
+        }
+      },
+      {
+        "amount": 20,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "içme suyu",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 10,
+    "calories": 34,
+    "suitableAgeInMonths": 12,
+    "allergicIngredients": [
+      {
+        "tr": "narenciye",
+        "en": "citrus"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Mandalinayı soyup beyaz liflerini ayıklayın.",
+        "en": "Peel the mandarin and remove white pith."
+      },
+      {
+        "tr": "Kısa süre buharda yumuşatın.",
+        "en": "Steam briefly until soft."
+      },
+      {
+        "tr": "Gerekirse süzerek püre yapın.",
+        "en": "Purée and strain if needed."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/meyve%2Fmeyve_018_1797590753680_1200x675.webp?alt=media&token=26105a00-6a77-4cff-a108-c35940bbf47e"
+  },
+  {
+    "id": "meyve_019",
+    "title": {
+      "tr": "Portakallı Hafif Meyve Ezmesi",
+      "en": "Light Orange Mash"
+    },
+    "description": {
+      "tr": "Portakalın suyu ve iç dokusu nazikçe yumuşatılır.",
+      "en": "Orange flesh is gently softened."
+    },
+    "category": 3,
+    "ingredients": [
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "pcs"
+        },
+        "baseName": {
+          "tr": "portakal",
+          "en": "orange"
+        },
+        "shoppingLabel": {
+          "tr": "portakal",
+          "en": "orange"
+        }
+      },
+      {
+        "amount": 25,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "içme suyu",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 12,
+    "calories": 29,
+    "suitableAgeInMonths": 10,
+    "allergicIngredients": [
+      {
+        "tr": "narenciye",
+        "en": "citrus"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Portakalın kabuğunu ve zarını iyice ayıklayın.",
+        "en": "Remove the peel and membranes well."
+      },
+      {
+        "tr": "Kısık ateşte çok kısa süre yumuşatın.",
+        "en": "Soften very briefly over low heat."
+      },
+      {
+        "tr": "Pürüzsüz olana kadar ezin.",
+        "en": "Mash until smooth."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/meyve%2Fmeyve_019_1797590767413_1200x675.webp?alt=media&token=c66bf5f4-40f4-41be-9fa3-dea011e0a13e"
+  },
+  {
+    "id": "meyve_020",
+    "title": {
+      "tr": "Buharda Kivi Tatlısı",
+      "en": "Steamed Kiwi Treat"
+    },
+    "description": {
+      "tr": "Kivi yumuşatılıp küçük porsiyon için güvenli dokuya getirilir.",
+      "en": "Kiwi is softened to a baby-friendly texture."
+    },
+    "category": 3,
+    "ingredients": [
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "pcs"
+        },
+        "baseName": {
+          "tr": "kivi",
+          "en": "kiwi"
+        },
+        "shoppingLabel": {
+          "tr": "kivi",
+          "en": "kiwi"
+        }
+      },
+      {
+        "amount": 20,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "içme suyu",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 8,
+    "calories": 24,
+    "suitableAgeInMonths": 14,
+    "allergicIngredients": [
+      {
+        "tr": "kivi",
+        "en": "kiwi"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Kivinin kabuğunu tamamen soyun.",
+        "en": "Peel the kiwi completely."
+      },
+      {
+        "tr": "Küçük doğrayıp kısa süre yumuşatın.",
+        "en": "Chop small and soften briefly."
+      },
+      {
+        "tr": "Ezerek pürüzsüz servis edin.",
+        "en": "Mash and serve smooth."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/meyve%2Fmeyve_020_1797590782618_1200x675.webp?alt=media&token=2dff6001-f43b-4c03-9a8b-75868939cc33"
+  },
+  {
+    "id": "meyve_021",
+    "title": {
+      "tr": "Vişneli Yumuşak Kase",
+      "en": "Soft Sour Cherry Bowl"
+    },
+    "description": {
+      "tr": "Vişne kısa pişirme ile yumuşatılır, ekşi tadı hafifler.",
+      "en": "Sour cherries are briefly cooked to soften their taste."
+    },
+    "category": 3,
+    "ingredients": [
+      {
+        "amount": 100,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "vişne",
+          "en": "sour cherry"
+        },
+        "shoppingLabel": {
+          "tr": "çekirdeksiz vişne",
+          "en": "pitted sour cherries"
+        }
+      },
+      {
+        "amount": 30,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "içme suyu",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 14,
+    "calories": 47,
+    "suitableAgeInMonths": 11,
+    "allergicIngredients": [],
+    "instructions": [
+      {
+        "tr": "Vişnelerin çekirdeklerini çıkarın.",
+        "en": "Remove the pits from the sour cherries."
+      },
+      {
+        "tr": "Az suyla kısa süre pişirin.",
+        "en": "Cook briefly with a little water."
+      },
+      {
+        "tr": "İyice ezip soğutun.",
+        "en": "Mash well and let cool."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/meyve%2Fmeyve_021_1797590798008_1200x675.webp?alt=media&token=4e6751a4-919b-4e4d-a436-a596ed03e62d"
+  },
+  {
+    "id": "meyve_022",
+    "title": {
+      "tr": "Frambuazlı Pürüzsüz Ezme",
+      "en": "Smooth Raspberry Mash"
+    },
+    "description": {
+      "tr": "Frambuaz ince süzülerek minicik taneler yumuşatılır.",
+      "en": "Raspberries are strained for a smooth texture."
+    },
+    "category": 3,
+    "ingredients": [
+      {
+        "amount": 80,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "frambuaz",
+          "en": "raspberry"
+        },
+        "shoppingLabel": {
+          "tr": "frambuaz",
+          "en": "raspberries"
+        }
+      },
+      {
+        "amount": 25,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "içme suyu",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 10,
+    "calories": 38,
+    "suitableAgeInMonths": 9,
+    "allergicIngredients": [
+      {
+        "tr": "frambuaz",
+        "en": "raspberry"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Frambuazları kısa süre ısıtın.",
+        "en": "Warm the raspberries briefly."
+      },
+      {
+        "tr": "Süzgeçten geçirerek çekirdeklerini ayırın.",
+        "en": "Pass through a sieve to remove seeds."
+      },
+      {
+        "tr": "İnce bir püre olarak sunun.",
+        "en": "Serve as a thin purée."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/meyve%2Fmeyve_022_1797590814307_1200x675.webp?alt=media&token=6f585b39-bf54-457a-8553-2a8b7daf53fe"
+  },
+  {
+    "id": "meyve_023",
+    "title": {
+      "tr": "Böğürtlenli Ilık Püre",
+      "en": "Warm Blackberry Purée"
+    },
+    "description": {
+      "tr": "Böğürtlen kısa pişirme ile yumuşatılıp süzülür.",
+      "en": "Blackberries are gently cooked and strained."
+    },
+    "category": 3,
+    "ingredients": [
+      {
+        "amount": 90,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "böğürtlen",
+          "en": "blackberry"
+        },
+        "shoppingLabel": {
+          "tr": "böğürtlen",
+          "en": "blackberries"
+        }
+      },
+      {
+        "amount": 25,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "içme suyu",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 12,
+    "calories": 41,
+    "suitableAgeInMonths": 16,
+    "allergicIngredients": [
+      {
+        "tr": "böğürtlen",
+        "en": "blackberry"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Böğürtlenleri kısa süre yumuşatın.",
+        "en": "Soften the blackberries briefly."
+      },
+      {
+        "tr": "Süzerek küçük çekirdekleri ayırın.",
+        "en": "Strain to remove tiny seeds."
+      },
+      {
+        "tr": "Pürüzsüz ve ılık servis edin.",
+        "en": "Serve smooth and warm."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/meyve%2Fmeyve_023_1797590828327_1200x675.webp?alt=media&token=7782e39e-8892-49db-9431-5b131185cce2"
+  },
+  {
+    "id": "meyve_024",
+    "title": {
+      "tr": "Ananaslı Yumuşak Lokma",
+      "en": "Soft Pineapple Spoonful"
+    },
+    "description": {
+      "tr": "Ananas kısa sürede pişirilip yumuşak bir karışım olur.",
+      "en": "Pineapple is briefly cooked into a soft mix."
+    },
+    "category": 3,
+    "ingredients": [
+      {
+        "amount": 100,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "ananas",
+          "en": "pineapple"
+        },
+        "shoppingLabel": {
+          "tr": "ananas",
+          "en": "pineapple"
+        }
+      },
+      {
+        "amount": 30,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "içme suyu",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 13,
+    "calories": 44,
+    "suitableAgeInMonths": 13,
+    "allergicIngredients": [
+      {
+        "tr": "ananas",
+        "en": "pineapple"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Ananası çok küçük küpler halinde doğrayın.",
+        "en": "Cut the pineapple into very small cubes."
+      },
+      {
+        "tr": "Az suyla yumuşayana kadar pişirin.",
+        "en": "Cook with a little water until soft."
+      },
+      {
+        "tr": "Ezip uygun kıvamı verin.",
+        "en": "Mash to the right texture."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/meyve%2Fmeyve_024_1797590843848_1200x675.webp?alt=media&token=53cfeffb-7235-4427-a86e-a7e0885710b4"
+  },
+  {
+    "id": "meyve_025",
+    "title": {
+      "tr": "Narlı Süzme Meyve Kasesi",
+      "en": "Strained Pomegranate Fruit Bowl"
+    },
+    "description": {
+      "tr": "Nar taneleri süzülerek yumuşak bir meyve bazına çevrilir.",
+      "en": "Pomegranate arils are strained into a soft fruit base."
+    },
+    "category": 3,
+    "ingredients": [
+      {
+        "amount": 120,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "nar",
+          "en": "pomegranate"
+        },
+        "shoppingLabel": {
+          "tr": "nar taneleri",
+          "en": "pomegranate arils"
+        }
+      },
+      {
+        "amount": 20,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "içme suyu",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 10,
+    "calories": 36,
+    "suitableAgeInMonths": 8,
+    "allergicIngredients": [
+      {
+        "tr": "nar",
+        "en": "pomegranate"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Nar tanelerini dikkatle ayıklayın.",
+        "en": "Carefully remove the arils."
+      },
+      {
+        "tr": "Ezerek suyunu çıkarın ve süzün.",
+        "en": "Crush to release juice and strain it."
+      },
+      {
+        "tr": "Tane kalmayacak şekilde sunun.",
+        "en": "Serve with no seeds left."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/meyve%2Fmeyve_025_1797590856888_1200x675.webp?alt=media&token=6124f034-de61-431f-951d-f1f493375f91"
+  },
+  {
+    "id": "meyve_026",
+    "title": {
+      "tr": "Çilekli Yumuşak Kaşık Tatlısı",
+      "en": "Soft Strawberry Spoon Dessert"
+    },
+    "description": {
+      "tr": "Çilek yavaşça pişirilip bebek için yumuşak hale getirilir.",
+      "en": "Strawberries are slowly cooked to a baby-soft texture."
+    },
+    "category": 3,
+    "ingredients": [
+      {
+        "amount": 90,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "çilek",
+          "en": "strawberry"
+        },
+        "shoppingLabel": {
+          "tr": "çilek",
+          "en": "strawberries"
+        }
+      },
+      {
+        "amount": 25,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "içme suyu",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 11,
+    "calories": 39,
+    "suitableAgeInMonths": 7,
+    "allergicIngredients": [
+      {
+        "tr": "çilek",
+        "en": "strawberry"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Çilekleri yıkayıp küçük doğrayın.",
+        "en": "Wash and chop the strawberries small."
+      },
+      {
+        "tr": "Kısık ateşte yumuşatın.",
+        "en": "Soften over low heat."
+      },
+      {
+        "tr": "Püre haline getirip servis edin.",
+        "en": "Purée and serve."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/meyve%2Fmeyve_026_1797590870058_1200x675.webp?alt=media&token=8bb3150a-59fb-4146-9ddd-959064bcdb97"
   }
 ]

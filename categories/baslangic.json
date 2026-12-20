@@ -1494,5 +1494,661 @@
       }
     ],
     "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/baslangic%2Fbaslangic_022_1794221646245_1200x675.webp?alt=media&token=0f02a2bb-ac1f-486c-b1fd-9af96eb46f50"
+  },
+  {
+    "id": "baslangic_023",
+    "title": {
+      "tr": "Pirinçli Kırmızı Mercimek Püresi",
+      "en": "Red Lentil and Rice Purée"
+    },
+    "description": {
+      "tr": "Yumuşak dokulu, sade ve 6 ay için uygun bir başlangıç tabağı.",
+      "en": "A smooth, simple starter for 6 months."
+    },
+    "category": 1,
+    "ingredients": [
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tablespoon"
+        },
+        "baseName": {
+          "tr": "kırmızı mercimek",
+          "en": "red lentils"
+        },
+        "shoppingLabel": {
+          "tr": "kırmızı mercimek",
+          "en": "red lentils"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tablespoon"
+        },
+        "baseName": {
+          "tr": "pirinç",
+          "en": "rice"
+        },
+        "shoppingLabel": {
+          "tr": "pirinç",
+          "en": "rice"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "su bardağı",
+          "en": "cups"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "drinking water"
+        }
+      }
+    ],
+    "preparationTime": 20,
+    "calories": 85,
+    "suitableAgeInMonths": 6,
+    "allergicIngredients": [],
+    "instructions": [
+      {
+        "tr": "Mercimek ve pirinci iyice yıkayın.",
+        "en": "Rinse the lentils and rice well."
+      },
+      {
+        "tr": "Suda tamamen yumuşayana kadar pişirin.",
+        "en": "Cook in water until fully soft."
+      },
+      {
+        "tr": "Blenderdan geçirip pürüzsüz hale getirin.",
+        "en": "Blend until smooth."
+      },
+      {
+        "tr": "Gerekirse az suyla inceltin ve ılıtın.",
+        "en": "Thin with a little water if needed and cool before serving."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/baslangic%2Fbaslangic_023_1797579915628_1200x675.webp?alt=media&token=6c309764-47e3-4c08-a189-08c8e070c0ea"
+  },
+  {
+    "id": "baslangic_024",
+    "title": {
+      "tr": "Kayısılı Yulaf Püresi",
+      "en": "Apricot Oat Purée"
+    },
+    "description": {
+      "tr": "Tatlılığı doğal kayısılardan gelen, yumuşacık bir püre.",
+      "en": "A soft purée with gentle sweetness from apricots."
+    },
+    "category": 1,
+    "ingredients": [
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "adet",
+          "en": "pieces"
+        },
+        "baseName": {
+          "tr": "kayısı",
+          "en": "apricots"
+        },
+        "shoppingLabel": {
+          "tr": "kayısı",
+          "en": "apricots"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tablespoon"
+        },
+        "baseName": {
+          "tr": "yulaf ezmesi",
+          "en": "rolled oats"
+        },
+        "shoppingLabel": {
+          "tr": "yulaf ezmesi",
+          "en": "rolled oats"
+        }
+      },
+      {
+        "amount": 1.5,
+        "unit": {
+          "tr": "su bardağı",
+          "en": "cups"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "drinking water"
+        }
+      }
+    ],
+    "preparationTime": 15,
+    "calories": 72,
+    "suitableAgeInMonths": 6,
+    "allergicIngredients": [],
+    "instructions": [
+      {
+        "tr": "Kayısıları yıkayıp çekirdeklerini çıkarın.",
+        "en": "Wash the apricots and remove the pits."
+      },
+      {
+        "tr": "Yulafı suyla birlikte iyice pişirin.",
+        "en": "Cook the oats well with water."
+      },
+      {
+        "tr": "Kayısıları ekleyip kısa süre daha pişirin.",
+        "en": "Add the apricots and cook a little longer."
+      },
+      {
+        "tr": "Tamamen pürüzsüz olacak şekilde ezin.",
+        "en": "Mash or blend until fully smooth."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/baslangic%2Fbaslangic_024_1797579935236_1200x675.webp?alt=media&token=35819456-9413-404a-ab5f-3e274c31c3d5"
+  },
+  {
+    "id": "baslangic_025",
+    "title": {
+      "tr": "Ayvalı Pirinç Püresi",
+      "en": "Quince and Rice Purée"
+    },
+    "description": {
+      "tr": "Ayvanın aromasıyla hafif, sade ve nazik bir başlangıç.",
+      "en": "A light, gentle starter with the aroma of quince."
+    },
+    "category": 1,
+    "ingredients": [
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "ayva",
+          "en": "quince"
+        },
+        "shoppingLabel": {
+          "tr": "ayva",
+          "en": "quince"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tablespoon"
+        },
+        "baseName": {
+          "tr": "pirinç",
+          "en": "rice"
+        },
+        "shoppingLabel": {
+          "tr": "pirinç",
+          "en": "rice"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "su bardağı",
+          "en": "cups"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "drinking water"
+        }
+      }
+    ],
+    "preparationTime": 25,
+    "calories": 78,
+    "suitableAgeInMonths": 6,
+    "allergicIngredients": [],
+    "instructions": [
+      {
+        "tr": "Ayvayı soyup çekirdeğini çıkarın ve küçük doğrayın.",
+        "en": "Peel the quince, remove the core, and chop it small."
+      },
+      {
+        "tr": "Pirinçle birlikte yumuşayana kadar pişirin.",
+        "en": "Cook with rice until very soft."
+      },
+      {
+        "tr": "Pürüzsüz kıvam için blenderdan geçirin.",
+        "en": "Blend for a smooth texture."
+      },
+      {
+        "tr": "Ilıyınca servis edin.",
+        "en": "Serve once lukewarm."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/baslangic%2Fbaslangic_025_1797579950710_1200x675.webp?alt=media&token=d3084028-c7e2-4b94-89f2-cc9f10a1f902"
+  },
+  {
+    "id": "baslangic_026",
+    "title": {
+      "tr": "Ispanaklı Pirinç Püresi",
+      "en": "Spinach and Rice Purée"
+    },
+    "description": {
+      "tr": "Ispanağın rengini taşıyan, yumuşak dokulu bir öğün.",
+      "en": "A soft meal with the gentle flavor of spinach."
+    },
+    "category": 1,
+    "ingredients": [
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "su bardağı",
+          "en": "cup"
+        },
+        "baseName": {
+          "tr": "ıspanak",
+          "en": "spinach"
+        },
+        "shoppingLabel": {
+          "tr": "ıspanak",
+          "en": "spinach"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tablespoon"
+        },
+        "baseName": {
+          "tr": "pirinç",
+          "en": "rice"
+        },
+        "shoppingLabel": {
+          "tr": "pirinç",
+          "en": "rice"
+        }
+      },
+      {
+        "amount": 1.5,
+        "unit": {
+          "tr": "su bardağı",
+          "en": "cups"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "drinking water"
+        }
+      }
+    ],
+    "preparationTime": 18,
+    "calories": 50,
+    "suitableAgeInMonths": 6,
+    "allergicIngredients": [],
+    "instructions": [
+      {
+        "tr": "Ispanakları iyice yıkayın ve ince doğrayın.",
+        "en": "Wash the spinach well and chop it finely."
+      },
+      {
+        "tr": "Pirinçle birlikte tamamen yumuşayana kadar pişirin.",
+        "en": "Cook with rice until fully soft."
+      },
+      {
+        "tr": "Blenderdan geçirip akışkan bir püre yapın.",
+        "en": "Blend into a smooth purée."
+      },
+      {
+        "tr": "Servisten önce ılıtın.",
+        "en": "Cool before serving."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/baslangic%2Fbaslangic_026_1797579966813_1200x675.webp?alt=media&token=d95b9f45-92db-4d13-9257-ad3dfb62dde1"
+  },
+  {
+    "id": "baslangic_027",
+    "title": {
+      "tr": "Pırasalı Yulaf Püresi",
+      "en": "Leek and Oat Purée"
+    },
+    "description": {
+      "tr": "Nazik aromalı, kaşıktan kolay akan bir püre.",
+      "en": "A gently flavored purée that flows easily from the spoon."
+    },
+    "category": 1,
+    "ingredients": [
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "küçük sap",
+          "en": "small stalk"
+        },
+        "baseName": {
+          "tr": "pırasa",
+          "en": "leek"
+        },
+        "shoppingLabel": {
+          "tr": "pırasa",
+          "en": "leek"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tablespoon"
+        },
+        "baseName": {
+          "tr": "yulaf ezmesi",
+          "en": "rolled oats"
+        },
+        "shoppingLabel": {
+          "tr": "yulaf ezmesi",
+          "en": "rolled oats"
+        }
+      },
+      {
+        "amount": 1.5,
+        "unit": {
+          "tr": "su bardağı",
+          "en": "cups"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "drinking water"
+        }
+      }
+    ],
+    "preparationTime": 20,
+    "calories": 64,
+    "suitableAgeInMonths": 6,
+    "allergicIngredients": [],
+    "instructions": [
+      {
+        "tr": "Pırasayı çok ince doğrayın ve iyice yıkayın.",
+        "en": "Chop the leek very finely and wash it well."
+      },
+      {
+        "tr": "Yulafla birlikte suda tamamen yumuşatın.",
+        "en": "Soften it fully in water with the oats."
+      },
+      {
+        "tr": "Gerekirse süzgeçten geçirerek inceltin.",
+        "en": "Pass through a fine sieve if needed."
+      },
+      {
+        "tr": "Pürüzsüz olunca servis edin.",
+        "en": "Serve when smooth."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/baslangic%2Fbaslangic_027_1797579983815_1200x675.webp?alt=media&token=35fab7fe-3c57-4328-9032-c089e6540ad5"
+  },
+  {
+    "id": "baslangic_028",
+    "title": {
+      "tr": "Erikli Pirinç Lapası",
+      "en": "Plum and Rice Porridge"
+    },
+    "description": {
+      "tr": "Hafif ekşimsi tadıyla yumuşak bir ilk tat.",
+      "en": "A soft first taste with a mild tart note."
+    },
+    "category": 1,
+    "ingredients": [
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "adet",
+          "en": "pieces"
+        },
+        "baseName": {
+          "tr": "erik",
+          "en": "plums"
+        },
+        "shoppingLabel": {
+          "tr": "erik",
+          "en": "plums"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tablespoon"
+        },
+        "baseName": {
+          "tr": "pirinç",
+          "en": "rice"
+        },
+        "shoppingLabel": {
+          "tr": "pirinç",
+          "en": "rice"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "su bardağı",
+          "en": "cups"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "drinking water"
+        }
+      }
+    ],
+    "preparationTime": 20,
+    "calories": 58,
+    "suitableAgeInMonths": 6,
+    "allergicIngredients": [],
+    "instructions": [
+      {
+        "tr": "Eriklerin çekirdeklerini çıkarıp küçük doğrayın.",
+        "en": "Remove the plum pits and chop them small."
+      },
+      {
+        "tr": "Pirinçle birlikte iyice pişirin.",
+        "en": "Cook well with the rice."
+      },
+      {
+        "tr": "Tamamen ezip pürüzsüz hale getirin.",
+        "en": "Mash until completely smooth."
+      },
+      {
+        "tr": "Ilıtarak servis edin.",
+        "en": "Serve lukewarm."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/baslangic%2Fbaslangic_028_1797580001528_1200x675.webp?alt=media&token=d0242ae9-369f-4fba-b391-b0f54982f71c"
+  },
+  {
+    "id": "baslangic_029",
+    "title": {
+      "tr": "Kerevizli Pirinç Püresi",
+      "en": "Celery and Rice Purée"
+    },
+    "description": {
+      "tr": "Sebze tadını yumuşak veren sade bir başlangıç.",
+      "en": "A simple starter with a very soft vegetable taste."
+    },
+    "category": 1,
+    "ingredients": [
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "küçük parça",
+          "en": "small piece"
+        },
+        "baseName": {
+          "tr": "kereviz",
+          "en": "celery"
+        },
+        "shoppingLabel": {
+          "tr": "kereviz",
+          "en": "celery"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tablespoon"
+        },
+        "baseName": {
+          "tr": "pirinç",
+          "en": "rice"
+        },
+        "shoppingLabel": {
+          "tr": "pirinç",
+          "en": "rice"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "su bardağı",
+          "en": "cups"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "drinking water"
+        }
+      }
+    ],
+    "preparationTime": 22,
+    "calories": 52,
+    "suitableAgeInMonths": 6,
+    "allergicIngredients": [],
+    "instructions": [
+      {
+        "tr": "Kerevizi soyup çok küçük doğrayın.",
+        "en": "Peel the celery and chop it very small."
+      },
+      {
+        "tr": "Pirinçle birlikte iyice yumuşayana kadar pişirin.",
+        "en": "Cook with rice until very soft."
+      },
+      {
+        "tr": "Blenderdan geçirip ince bir kıvam alın.",
+        "en": "Blend to a fine texture."
+      },
+      {
+        "tr": "Gerekirse biraz su ekleyin.",
+        "en": "Add a little water if needed."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/baslangic%2Fbaslangic_029_1797580016614_1200x675.webp?alt=media&token=8bbdf0d7-5fda-4dbe-a0d1-7a923709aab8"
+  },
+  {
+    "id": "baslangic_030",
+    "title": {
+      "tr": "Hafif Kuru Kayısılı Yulaf Ezmesi",
+      "en": "Mild Dried Apricot Oat Porridge"
+    },
+    "description": {
+      "tr": "Yumuşacık, kaşıklanabilir ve doğal tatlılıkta bir lapadır.",
+      "en": "A soft, spoonable porridge with natural sweetness."
+    },
+    "category": 1,
+    "ingredients": [
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "adet",
+          "en": "pieces"
+        },
+        "baseName": {
+          "tr": "kuru kayısı",
+          "en": "dried apricots"
+        },
+        "shoppingLabel": {
+          "tr": "kuru kayısı",
+          "en": "dried apricots"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tablespoon"
+        },
+        "baseName": {
+          "tr": "yulaf ezmesi",
+          "en": "rolled oats"
+        },
+        "shoppingLabel": {
+          "tr": "yulaf ezmesi",
+          "en": "rolled oats"
+        }
+      },
+      {
+        "amount": 1.5,
+        "unit": {
+          "tr": "su bardağı",
+          "en": "cups"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "içme suyu",
+          "en": "drinking water"
+        }
+      }
+    ],
+    "preparationTime": 15,
+    "calories": 70,
+    "suitableAgeInMonths": 6,
+    "allergicIngredients": [],
+    "instructions": [
+      {
+        "tr": "Kuru kayısıları küçük doğrayın.",
+        "en": "Chop the dried apricots small."
+      },
+      {
+        "tr": "Yulafla birlikte suda yumuşayana kadar pişirin.",
+        "en": "Cook with the oats in water until soft."
+      },
+      {
+        "tr": "Pürüzsüzleşene kadar ezin veya blenderdan geçirin.",
+        "en": "Mash or blend until smooth."
+      },
+      {
+        "tr": "Servisten önce ılıtın.",
+        "en": "Cool before serving."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/baslangic%2Fbaslangic_030_1797580031946_1200x675.webp?alt=media&token=2c059b9b-ac77-488b-8fef-6d8d8e904dcc"
   }
 ]

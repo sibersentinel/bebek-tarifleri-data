@@ -340,7 +340,6 @@
         "en": "Mash with a fork and serve warm."
       }
     ],
-    "instructions_en": null,
     "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/tahilli%2Ftahilli_005_1785097559004_1200x675.webp?alt=media&token=62036c20-b920-4f7c-b40f-4c33cbf5efbc"
   },
   {
@@ -706,12 +705,12 @@
   {
     "id": "tahilli_012",
     "title": {
-      "tr": "Ilık Kabaklı Buğday Aşı",
-      "en": "Warm Pumpkin Wheat Porridge"
+      "tr": "Ilık Muzlu Darı Lapası",
+      "en": "Warm Millet Porridge with Banana"
     },
     "description": {
-      "tr": "Aşurelik buğdayı çok yumuşayıp kabakla buluşturduğumuz, kaşıktan kolay yenebilen sade bir ara öğün.",
-      "en": "A simple snack where soft wheat berries meet pumpkin in a spoon-friendly texture."
+      "tr": "Darı ununu yumuşak kıvamda pişirip muzla tatlandırdığımız, kaşıkla kolay yenebilen sade bir ara öğün.",
+      "en": "A simple spoon-friendly snack made by cooking millet flour into a soft porridge and blending in banana."
     },
     "category": 4,
     "ingredients": [
@@ -722,12 +721,12 @@
           "en": "tbsp"
         },
         "baseName": {
-          "tr": "aşurelik buğday",
-          "en": "wheat berries"
+          "tr": "darı unu",
+          "en": "millet flour"
         },
         "shoppingLabel": {
-          "tr": "aşurelik buğday",
-          "en": "wheat berries"
+          "tr": "darı unu",
+          "en": "millet flour"
         }
       },
       {
@@ -740,93 +739,47 @@
           "tr": "su",
           "en": "water"
         },
-        "shoppingLabel": {
-          "tr": "su",
-          "en": "water"
-        }
+        "shoppingLabel": null
       },
       {
         "amount": 0.5,
         "unit": {
-          "tr": "su bardağı",
-          "en": "rendelenmiş kabak"
+          "tr": "adet",
+          "en": "piece"
         },
         "baseName": {
-          "tr": "kabak",
-          "en": "pumpkin"
+          "tr": "muz",
+          "en": "banana"
         },
         "shoppingLabel": {
-          "tr": "kabak",
-          "en": "pumpkin"
-        }
-      },
-      {
-        "amount": 2,
-        "unit": {
-          "tr": "yemek kaşığı",
-          "en": "tbsp"
-        },
-        "baseName": {
-          "tr": "yoğurt",
-          "en": "yogurt"
-        },
-        "shoppingLabel": {
-          "tr": "yoğurt",
-          "en": "yogurt"
-        }
-      },
-      {
-        "amount": 1,
-        "unit": {
-          "tr": "çay kaşığı",
-          "en": "tsp"
-        },
-        "baseName": {
-          "tr": "zeytinyağı",
-          "en": "olive oil"
-        },
-        "shoppingLabel": {
-          "tr": "zeytinyağı",
-          "en": "olive oil"
+          "tr": "muz",
+          "en": "banana"
         }
       }
     ],
-    "preparationTime": 25,
-    "calories": 160,
+    "preparationTime": 15,
+    "calories": 135,
     "suitableAgeInMonths": 12,
-    "allergicIngredients": [
-      {
-        "tr": "glutenli buğday",
-        "en": "wheat gluten"
-      },
-      {
-        "tr": "süt ürünü",
-        "en": "dairy"
-      },
-      {
-        "tr": "süt",
-        "en": "milk"
-      }
-    ],
+    "allergicIngredients": [],
     "instructions": [
       {
-        "tr": "Buğdayı bol suda çok yumuşayana kadar haşla; gerekirse su ekle.",
-        "en": "Boil the wheat berries in plenty of water until very soft; add more water if needed."
+        "tr": "Darı ununu suyla topaksız olacak şekilde karıştırıp kısık ateşte koyulaşana kadar pişir.",
+        "en": "Whisk the millet flour with water and cook over low heat until it thickens."
       },
       {
-        "tr": "Kabağı ekleyip birkaç dakika daha pişir.",
-        "en": "Add the pumpkin and cook for a few more minutes."
+        "tr": "Muzu çatalla ezin ve ocaktan alınca içine ekleyin.",
+        "en": "Mash the banana with a fork and stir it in after removing from the heat."
       },
       {
-        "tr": "Ocaktan almadan önce hafifçe ez; taneler bebeğin rahatça alacağı kadar yumuşak olsun.",
-        "en": "Lightly mash before removing from the heat; keep the bits very soft."
+        "tr": "Kıvam çok koyuysa az miktarda sıcak su ekleyin; bebeğin rahatça kaşıklayabileceği yumuşaklıkta olsun.",
+        "en": "If it gets too thick, add a little hot water; keep it soft enough for easy spoon-feeding."
       },
       {
-        "tr": "Ilıyınca yoğurt ve zeytinyağı ekleyip karıştır.",
-        "en": "When warm, stir in the yogurt and olive oil."
+        "tr": "Ilıyınca servis edin.",
+        "en": "Serve warm."
       }
     ],
-    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/tahilli%2Ftahilli_012_1785225858437_1200x675.webp?alt=media&token=75ed2074-6e56-45c8-9d4a-7c6e3fac92a8"
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/tahilli%2Ftahilli_012_1797599039570_1200x675.webp?alt=media&token=85df2179-7b98-4c92-bdcf-028ae0bf1441"
   },
   {
     "id": "tahilli_013",
@@ -1370,5 +1323,885 @@
       }
     ],
     "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/tahilli%2Ftahilli_018_1785311218489_1200x675.webp?alt=media&token=165f5871-ca55-477f-9663-d90caccbf997"
+  },
+  {
+    "id": "tahilli_019",
+    "title": {
+      "tr": "Sıcacık Arpa Unu ve Armut Ezmesi",
+      "en": "Warm Barley Flour and Pear Mash"
+    },
+    "description": {
+      "tr": "Yumuşak dokulu, kaşıkla kolay yenebilen hafif bir tahıl lapası.",
+      "en": "A soft, spoon-friendly cereal porridge with a gentle texture."
+    },
+    "category": 4,
+    "ingredients": [
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "arpa unu",
+          "en": "barley flour"
+        },
+        "shoppingLabel": {
+          "tr": "arpa unu",
+          "en": "barley flour"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "armut",
+          "en": "pear"
+        },
+        "shoppingLabel": {
+          "tr": "armut",
+          "en": "pear"
+        }
+      },
+      {
+        "amount": 180,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 15,
+    "calories": 120,
+    "suitableAgeInMonths": 13,
+    "allergicIngredients": [
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "arpa",
+        "en": "barley"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Armutu buharda yumuşatıp püreleyin.",
+        "en": "Steam the pear until soft, then mash it."
+      },
+      {
+        "tr": "Arpa ununu suyla kısık ateşte karıştırarak pişirin.",
+        "en": "Cook the barley flour with water over low heat, stirring."
+      },
+      {
+        "tr": "Püreyi ekleyip 1-2 dakika daha karıştırın.",
+        "en": "Add the pear puree and stir for 1-2 more minutes."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/tahilli%2Ftahilli_019_1797588812004_1200x675.webp?alt=media&token=a37aa429-34e3-4487-9a81-96e5f530fcdd"
+  },
+  {
+    "id": "tahilli_020",
+    "title": {
+      "tr": "Ilık Pirinç Ezmesi ve Kayısı",
+      "en": "Gentle Rice Mash with Apricot"
+    },
+    "description": {
+      "tr": "Kıvamı yumuşak, meyveyle dengelenmiş sade bir kâse.",
+      "en": "A mild bowl with a soft texture and balanced fruit flavor."
+    },
+    "category": 4,
+    "ingredients": [
+      {
+        "amount": 4,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pirinç unu",
+          "en": "rice flour"
+        },
+        "shoppingLabel": {
+          "tr": "pirinç unu",
+          "en": "rice flour"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "kuru kayısı",
+          "en": "dried apricot"
+        },
+        "shoppingLabel": {
+          "tr": "kuru kayısı",
+          "en": "dried apricot"
+        }
+      },
+      {
+        "amount": 220,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 12,
+    "calories": 110,
+    "suitableAgeInMonths": 12,
+    "allergicIngredients": [],
+    "instructions": [
+      {
+        "tr": "Kayısıları suda yumuşatıp püreleyin.",
+        "en": "Soften the apricots in water and mash them."
+      },
+      {
+        "tr": "Pirinç ununu suyla muhallebi gibi pişirin.",
+        "en": "Cook the rice flour with water like a smooth pudding."
+      },
+      {
+        "tr": "Kayısı püresini ekleyip kısa süre karıştırın.",
+        "en": "Add the apricot puree and stir briefly."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/tahilli%2Ftahilli_020_1797588831237_1200x675.webp?alt=media&token=8aecabef-1a55-4780-a366-9372ad106ce7"
+  },
+  {
+    "id": "tahilli_021",
+    "title": {
+      "tr": "Kabaklı Yumuşak İrmik Kasesi",
+      "en": "Soft Semolina Bowl with Pumpkin"
+    },
+    "description": {
+      "tr": "Kaşıkla ezilen, pürüzsüz ve sakin bir öğün.",
+      "en": "A smooth, gently mashed meal for easy spoon-feeding."
+    },
+    "category": 4,
+    "ingredients": [
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "irmik",
+          "en": "semolina"
+        },
+        "shoppingLabel": {
+          "tr": "irmik",
+          "en": "semolina"
+        }
+      },
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "kabak püresi",
+          "en": "pumpkin puree"
+        },
+        "shoppingLabel": {
+          "tr": "kabak püresi",
+          "en": "pumpkin puree"
+        }
+      },
+      {
+        "amount": 200,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 15,
+    "calories": 130,
+    "suitableAgeInMonths": 8,
+    "allergicIngredients": [
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "İrmiği suyla düşük ateşte karıştırarak pişirin.",
+        "en": "Cook the semolina with water over low heat, stirring."
+      },
+      {
+        "tr": "Kabak püresini ekleyip yumuşak bir kıvama getirin.",
+        "en": "Add the pumpkin puree and make it soft and smooth."
+      },
+      {
+        "tr": "Ilıyınca bebeğinize uygun şekilde servis edin.",
+        "en": "Let it cool to a warm temperature before serving."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/tahilli%2Ftahilli_021_1797588845567_1200x675.webp?alt=media&token=b16665f7-ebb5-41c5-b2dd-93ca6f0a3a7f"
+  },
+  {
+    "id": "tahilli_022",
+    "title": {
+      "tr": "Sebze Suyunda İnce Bulgur Aşı",
+      "en": "Fine Bulgur Dish in Vegetable Broth"
+    },
+    "description": {
+      "tr": "Küçük taneli, kolay ezilen ve sıcak servis edilen bir öğün.",
+      "en": "A small-grain, easy-to-mash meal served warm."
+    },
+    "category": 4,
+    "ingredients": [
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "ince bulgur",
+          "en": "fine bulgur"
+        },
+        "shoppingLabel": {
+          "tr": "ince bulgur",
+          "en": "fine bulgur"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "küçük adet",
+          "en": "small piece"
+        },
+        "baseName": {
+          "tr": "havuç",
+          "en": "carrot"
+        },
+        "shoppingLabel": {
+          "tr": "havuç",
+          "en": "carrot"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "küçük adet",
+          "en": "small piece"
+        },
+        "baseName": {
+          "tr": "kabak",
+          "en": "zucchini"
+        },
+        "shoppingLabel": {
+          "tr": "kabak",
+          "en": "zucchini"
+        }
+      },
+      {
+        "amount": 250,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 18,
+    "calories": 125,
+    "suitableAgeInMonths": 8,
+    "allergicIngredients": [
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Sebzeleri çok yumuşayana kadar haşlayın ve ezin.",
+        "en": "Boil the vegetables until very soft, then mash them."
+      },
+      {
+        "tr": "Bulguru suyla iyice pişirin.",
+        "en": "Cook the bulgur thoroughly with water."
+      },
+      {
+        "tr": "Sebze püresini ekleyip kısa süre daha pişirin.",
+        "en": "Add the vegetable puree and cook briefly again."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/tahilli%2Ftahilli_022_1797588863035_1200x675.webp?alt=media&token=ccda6511-5fdd-4392-b0e5-0c6bd4f8a1b5"
+  },
+  {
+    "id": "tahilli_023",
+    "title": {
+      "tr": "Yoğurtlu Yulaf Ezmesi ve Şeftali",
+      "en": "Oat Porridge with Yogurt and Peach"
+    },
+    "description": {
+      "tr": "Yumuşak, kaşıklanabilir ve ferah meyveli bir kâse.",
+      "en": "A soft, spoonable bowl with fresh fruit notes."
+    },
+    "category": 4,
+    "ingredients": [
+      {
+        "amount": 4,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "yulaf ezmesi",
+          "en": "rolled oats"
+        },
+        "shoppingLabel": {
+          "tr": "yulaf ezmesi",
+          "en": "rolled oats"
+        }
+      },
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "yoğurt",
+          "en": "yogurt"
+        },
+        "shoppingLabel": {
+          "tr": "yoğurt",
+          "en": "yogurt"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "şeftali",
+          "en": "peach"
+        },
+        "shoppingLabel": {
+          "tr": "şeftali",
+          "en": "peach"
+        }
+      },
+      {
+        "amount": 120,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 10,
+    "calories": 140,
+    "suitableAgeInMonths": 16,
+    "allergicIngredients": [
+      {
+        "tr": "süt",
+        "en": "milk"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Yulafı suyla yumuşayana kadar pişirin.",
+        "en": "Cook the oats with water until soft."
+      },
+      {
+        "tr": "Şeftaliyi ezip yulafa ekleyin.",
+        "en": "Mash the peach and add it to the oats."
+      },
+      {
+        "tr": "Ilıyınca yoğurtla karıştırın.",
+        "en": "When warm, mix in the yogurt."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/tahilli%2Ftahilli_023_1797588878261_1200x675.webp?alt=media&token=391d35a2-c4af-4d51-9329-b2e5c885d8d8"
+  },
+  {
+    "id": "tahilli_024",
+    "title": {
+      "tr": "Buharda Elmalı Yumuşak Buğday Kreması",
+      "en": "Steamed Apple Soft Wheat Cream"
+    },
+    "description": {
+      "tr": "Pürüzsüz ve sakin kıvamlı, hafif tatlımsı bir karışım.",
+      "en": "A smooth, gentle, mildly sweet blend."
+    },
+    "category": 4,
+    "ingredients": [
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "aşurelik buğday",
+          "en": "cracked wheat"
+        },
+        "shoppingLabel": {
+          "tr": "aşurelik buğday",
+          "en": "cracked wheat"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "elma",
+          "en": "apple"
+        },
+        "shoppingLabel": {
+          "tr": "elma",
+          "en": "apple"
+        }
+      },
+      {
+        "amount": 260,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 25,
+    "calories": 135,
+    "suitableAgeInMonths": 15,
+    "allergicIngredients": [
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Buğdayı çok yumuşayana kadar pişirin.",
+        "en": "Cook the cracked wheat until very soft."
+      },
+      {
+        "tr": "Elmayı buharda yumuşatıp ezin.",
+        "en": "Steam the apple until soft, then mash it."
+      },
+      {
+        "tr": "İkisini birleştirip kremamsı bir kıvam elde edin.",
+        "en": "Combine them to make a creamy texture."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/tahilli%2Ftahilli_024_1797588893457_1200x675.webp?alt=media&token=a0c0a354-4789-4e6e-b887-d87decd83ba5"
+  },
+  {
+    "id": "tahilli_025",
+    "title": {
+      "tr": "Mısır Unlu Sebze Lokması",
+      "en": "Cornmeal Veggie Spoon Mash"
+    },
+    "description": {
+      "tr": "Sebzeyle zenginleşen, yumuşak ve kolay ezilen bir öğün.",
+      "en": "A veggie-rich, soft and easily mashed meal."
+    },
+    "category": 4,
+    "ingredients": [
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "mısır unu",
+          "en": "cornmeal"
+        },
+        "shoppingLabel": {
+          "tr": "mısır unu",
+          "en": "cornmeal"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "havuç püresi",
+          "en": "carrot puree"
+        },
+        "shoppingLabel": {
+          "tr": "havuç püresi",
+          "en": "carrot puree"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "kabak püresi",
+          "en": "zucchini puree"
+        },
+        "shoppingLabel": {
+          "tr": "kabak püresi",
+          "en": "zucchini puree"
+        }
+      },
+      {
+        "amount": 220,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 14,
+    "calories": 115,
+    "suitableAgeInMonths": 14,
+    "allergicIngredients": [
+      {
+        "tr": "mısır",
+        "en": "corn"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Mısır ununu suyla topaksız şekilde pişirin.",
+        "en": "Cook the cornmeal with water until smooth and lump-free."
+      },
+      {
+        "tr": "Sebze pürelerini ekleyip kısa süre karıştırın.",
+        "en": "Add the vegetable purees and stir briefly."
+      },
+      {
+        "tr": "Doku tamamen yumuşak olmalı.",
+        "en": "The texture should be completely soft."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/tahilli%2Ftahilli_025_1797588906639_1200x675.webp?alt=media&token=8b0430b4-c305-4e65-ae69-50bfd181acc8"
+  },
+  {
+    "id": "tahilli_026",
+    "title": {
+      "tr": "Tarçınsız Pirinçli Kabak Kasesi",
+      "en": "Rice and Pumpkin Bowl, No Cinnamon"
+    },
+    "description": {
+      "tr": "Yumuşacık, hafif ve küçük kaşıklarla kolay alınan bir kâse.",
+      "en": "A very soft, light bowl that’s easy to scoop with a small spoon."
+    },
+    "category": 4,
+    "ingredients": [
+      {
+        "amount": 4,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pirinç",
+          "en": "rice"
+        },
+        "shoppingLabel": {
+          "tr": "pirinç",
+          "en": "rice"
+        }
+      },
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "kabak püresi",
+          "en": "pumpkin puree"
+        },
+        "shoppingLabel": {
+          "tr": "kabak püresi",
+          "en": "pumpkin puree"
+        }
+      },
+      {
+        "amount": 240,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 20,
+    "calories": 125,
+    "suitableAgeInMonths": 9,
+    "allergicIngredients": [],
+    "instructions": [
+      {
+        "tr": "Pirinci çok yumuşayana kadar pişirin.",
+        "en": "Cook the rice until very soft."
+      },
+      {
+        "tr": "Kabak püresini ekleyip ezerek karıştırın.",
+        "en": "Add the pumpkin puree and mash to combine."
+      },
+      {
+        "tr": "Kıvamı bebeğinize uygun şekilde ayarlayın.",
+        "en": "Adjust the texture to suit your baby."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/tahilli%2Ftahilli_026_1797588920671_1200x675.webp?alt=media&token=73a70202-ffca-45c2-b227-c8e7d3a69d94"
+  },
+  {
+    "id": "tahilli_027",
+    "title": {
+      "tr": "Hafif Buğday İrmikli Armut Kreması",
+      "en": "Light Wheat Semolina Cream with Pear"
+    },
+    "description": {
+      "tr": "Kıvamlı ama yumuşak, meyveyle tatlanan bir öğün.",
+      "en": "A thick yet soft meal lightly sweetened with fruit."
+    },
+    "category": 4,
+    "ingredients": [
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "buğday irmiği",
+          "en": "wheat semolina"
+        },
+        "shoppingLabel": {
+          "tr": "buğday irmiği",
+          "en": "wheat semolina"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "armut",
+          "en": "pear"
+        },
+        "shoppingLabel": {
+          "tr": "armut",
+          "en": "pear"
+        }
+      },
+      {
+        "amount": 200,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 15,
+    "calories": 128,
+    "suitableAgeInMonths": 10,
+    "allergicIngredients": [
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Armutu yumuşatıp ezin.",
+        "en": "Soften the pear and mash it."
+      },
+      {
+        "tr": "Buğday irmiğini suyla pişirin.",
+        "en": "Cook the wheat semolina with water."
+      },
+      {
+        "tr": "Armutu ekleyip kremamsı hale getirin.",
+        "en": "Add the pear and make it creamy."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/tahilli%2Ftahilli_027_1797588933516_1200x675.webp?alt=media&token=8375a8e6-cc30-4470-805c-9572c10565fd"
+  },
+  {
+    "id": "tahilli_028",
+    "title": {
+      "tr": "Yumuşak Yulaf ve Muz Ezmesi",
+      "en": "Soft Oat and Banana Mash"
+    },
+    "description": {
+      "tr": "Doğal meyve tatlılığıyla yumuşak, kısa süre pişen bir kâse.",
+      "en": "A softly cooked bowl with natural fruit sweetness."
+    },
+    "category": 4,
+    "ingredients": [
+      {
+        "amount": 4,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "yulaf ezmesi",
+          "en": "rolled oats"
+        },
+        "shoppingLabel": {
+          "tr": "yulaf ezmesi",
+          "en": "rolled oats"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "muz",
+          "en": "banana"
+        },
+        "shoppingLabel": {
+          "tr": "muz",
+          "en": "banana"
+        }
+      },
+      {
+        "amount": 160,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 10,
+    "calories": 135,
+    "suitableAgeInMonths": 11,
+    "allergicIngredients": [],
+    "instructions": [
+      {
+        "tr": "Yulafı suyla yumuşayana kadar pişirin.",
+        "en": "Cook the oats with water until soft."
+      },
+      {
+        "tr": "Muzu ezip yulafa ekleyin.",
+        "en": "Mash the banana and add it to the oats."
+      },
+      {
+        "tr": "Pürüzsüz ve kaşıklanabilir kıvamda servis edin.",
+        "en": "Serve it smooth and spoonable."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/tahilli%2Ftahilli_028_1797588947153_1200x675.webp?alt=media&token=bc7b689e-7daf-4654-8ea5-e02c478c8b32"
   }
 ]

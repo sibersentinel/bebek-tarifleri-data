@@ -243,46 +243,78 @@
   {
     "id": "alerjen_005",
     "title": {
-      "tr": "Miniğe Özel Yumuşacık Brokoli Ezmesi",
-      "en": "Broccoli Mash"
+      "tr": "Miniğe Özel Tahinli Muz Püresi",
+      "en": "Tahini Banana Puree"
     },
     "description": {
-      "tr": "Sadece brokoli ve sızma zeytinyağının saflığından oluşan, sindirimi kolay yeşil bir öğün.",
-      "en": "A simple green meal consisting of pure steamed broccoli and extra virgin olive oil, easy on the tummy."
+      "tr": "Olgun muzun yumuşak dokusuna az miktarda tahin eklenerek hazırlanan, ilk tatlar için uygun pürüzsüz bir püre.",
+      "en": "A smooth puree made with ripe banana and a small amount of tahini, suitable for early tastes."
     },
     "category": 11,
     "ingredients": [
       {
-        "amount": 3,
+        "amount": 1,
         "unit": {
-          "tr": "çiçek",
-          "en": "florets"
+          "tr": "adet",
+          "en": "piece"
         },
         "baseName": {
-          "tr": "brokoli",
-          "en": "broccoli"
+          "tr": "muz",
+          "en": "banana"
         },
         "shoppingLabel": {
-          "tr": "Brokoli",
-          "en": "Broccoli"
+          "tr": "muz",
+          "en": "banana"
         }
-      }
-    ],
-    "preparationTime": 12,
-    "calories": 25,
-    "suitableAgeInMonths": 6,
-    "allergicIngredients": [],
-    "instructions": [
-      {
-        "tr": "Brokolilerimizi buharda, o güzelim yeşil rengini ve tüm vitaminini içinde saklayacak şekilde iyice yumuşayana kadar pişirelim.",
-        "en": "Steam the broccoli florets until fully soft, ensuring all vitamins are preserved."
       },
       {
-        "tr": "Sıcak sıcakken çatalla nazikçe ezip, üzerine şifa niyetine birkaç damlacık soğuk sıkım zeytinyağı gezdirelim. Bebişimize güç versin!",
-        "en": "Mash with a fork while warm and drizzle a few drops of cold-pressed olive oil."
+        "amount": 0.5,
+        "unit": {
+          "tr": "tatlı kaşığı",
+          "en": "teaspoon"
+        },
+        "baseName": {
+          "tr": "tahin",
+          "en": "tahini"
+        },
+        "shoppingLabel": {
+          "tr": "tahin",
+          "en": "tahini"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "",
+          "en": ""
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": null
       }
     ],
-    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/alerjen%2FBrokoli%20Ezmesi_1200x675.webp?alt=media&token=8935214c-4c29-488d-b18f-fd4a970f49a9"
+    "preparationTime": 5,
+    "calories": 75,
+    "suitableAgeInMonths": 6,
+    "allergicIngredients": [
+      {
+        "tr": "Susam",
+        "en": "Sesame"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Muzu çatalla iyice ezin.",
+        "en": "Mash the banana well with a fork."
+      },
+      {
+        "tr": "Tahin ve çok az su ekleyip pürüzsüz olana kadar karıştırın.",
+        "en": "Add tahini and a little water, then mix until smooth."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/alerjen%2Falerjen_005_1797599055329_1200x675.webp?alt=media&token=512eb8e6-3260-4966-8d90-bbae56893e9c"
   },
   {
     "id": "alerjen_006",

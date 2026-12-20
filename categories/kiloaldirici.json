@@ -284,12 +284,12 @@
   {
     "id": "kilo_005",
     "title": {
-      "tr": "Büyüyen Bebeklere Avokadolu Yumurta Sarısı",
-      "en": "Avocado Egg Cream"
+      "tr": "Avokadolu Tatlı Patates Ezmesi",
+      "en": "Avocado Sweet Potato Mash"
     },
     "description": {
-      "tr": "Avokadonun değerli bitkisel yağları ile yumurta sarısının protein gücünün birleştiği, kilo aldırıcı harika bir kahvaltı.",
-      "en": "A weight-gaining breakfast cream combining the healthy plant fats of avocado and the protein power of egg yolk."
+      "tr": "Avokado ve tatlı patatesin yumuşak dokuda birleştiği, bebeğe uygun besleyici bir ara öğün.",
+      "en": "A baby-friendly, soft-textured snack made by combining avocado and sweet potato."
     },
     "category": 16,
     "ingredients": [
@@ -304,46 +304,45 @@
           "en": "avocado"
         },
         "shoppingLabel": {
-          "tr": "Avokado",
-          "en": "Avocado"
+          "tr": "avokado",
+          "en": "avocado"
         }
       },
       {
         "amount": 1,
         "unit": {
-          "tr": "adet",
-          "en": "pcs"
+          "tr": "küçük adet",
+          "en": "small pcs"
         },
         "baseName": {
-          "tr": "haşlanmış yumurta sarısı",
-          "en": "boiled egg yolk"
+          "tr": "tatlı patates",
+          "en": "sweet potato"
         },
         "shoppingLabel": {
-          "tr": "Yumurta",
-          "en": "Egg"
+          "tr": "tatlı patates",
+          "en": "sweet potato"
         }
       }
     ],
-    "preparationTime": 5,
-    "calories": 165,
+    "preparationTime": 20,
+    "calories": 105,
     "suitableAgeInMonths": 8,
-    "allergicIngredients": [
-      {
-        "tr": "yumurta",
-        "en": "egg"
-      }
-    ],
+    "allergicIngredients": [],
     "instructions": [
       {
-        "tr": "Olgunlaşmış avokadomuzun içini kaşıkla narince çıkarıp, şifa küpü haşlanmış yumurta sarısıyla buluşturalım.",
-        "en": "Scoop out a ripe avocado and place it in a bowl with the boiled egg yolk."
+        "tr": "Tatlı patatesi kabuğu soyulmuş halde buharda ya da suda tamamen yumuşayana kadar pişirin.",
+        "en": "Steam or boil the peeled sweet potato until fully soft."
       },
       {
-        "tr": "Çatalla anne özeniyle ezip homojen, yumuşacık bir krema kıvamına getirdikten sonra miniğimize taze taze yedirelim.",
-        "en": "Mash with a fork until it forms a smooth cream consistency and serve fresh."
+        "tr": "Avokadonun içini ekleyin ve ikisini birlikte çatalla ezerek pürüzsüz, bebeğe uygun bir kıvam elde edin.",
+        "en": "Add the avocado and mash together with a fork until smooth and baby-friendly."
+      },
+      {
+        "tr": "Gerekirse az miktarda ılık su ekleyip kıvamı açın ve taze olarak servis edin.",
+        "en": "If needed, add a little warm water to loosen the texture and serve fresh."
       }
     ],
-    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/kiloaldirici%2FAvokadolu_Yumurta_Sar%C4%B1s%C4%B1_202607031422_1200x675.webp?alt=media&token=f600e088-dbed-472c-b680-c0de3630278b"
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/kiloaldirici%2Fkilo_005_1797599069874_1200x675.webp?alt=media&token=b513dd8e-ed5e-4de1-b7fc-bd9555a96fa2"
   },
   {
     "id": "kilo_006",

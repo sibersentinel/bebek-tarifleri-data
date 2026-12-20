@@ -46,46 +46,62 @@
   {
     "id": "sebze_002",
     "title": {
-      "tr": "Güneş Renkli Havuç Püresi",
-      "en": "Carrot Puree"
+      "tr": "Yumuşacık Taze Fasulye Püresi",
+      "en": "Soft Green Bean Puree"
     },
     "description": {
-      "tr": "Hafif tatlı aromasıyla bebeklerin en sevdiği sebzelerden olan, bol A vitaminli havuç püresi.",
-      "en": "A vitamin A-rich carrot puree, one of the most beloved vegetables by babies due to its mildly sweet flavor."
+      "tr": "Bebeklere uygun, iyice pişirilmiş ve pürüzsüzleştirilmiş hafif bir taze fasulye püresi.",
+      "en": "A baby-friendly, thoroughly cooked and smooth green bean puree."
     },
     "category": 2,
     "ingredients": [
       {
-        "amount": 1,
+        "amount": 80,
         "unit": {
-          "tr": "adet",
-          "en": "pcs"
+          "tr": "g",
+          "en": "g"
         },
         "baseName": {
-          "tr": "havuç",
-          "en": "carrot"
+          "tr": "taze fasulye",
+          "en": "green beans"
         },
         "shoppingLabel": {
-          "tr": "Havuç",
-          "en": "Carrot"
+          "tr": "taze fasulye",
+          "en": "green beans"
         }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": null
       }
     ],
-    "preparationTime": 15,
-    "calories": 40,
+    "preparationTime": 20,
+    "calories": 30,
     "suitableAgeInMonths": 6,
     "allergicIngredients": [],
     "instructions": [
       {
-        "tr": "Güneş renkli havucumuzu bir güzel yıkayıp kabuklarını soyalım, çabucak yumuşasın diye halka halka doğrayalım.",
-        "en": "Wash and peel the carrot, then slice it into rings for quicker cooking."
+        "tr": "Taze fasulyeleri yıkayıp uçlarını ayıklayın ve küçük parçalara kesin.",
+        "en": "Wash the green beans, trim the ends, and cut them into small pieces."
       },
       {
-        "tr": "Buharda veya çok az temiz suda havuçlar lokum gibi olana kadar haşlayıp, çatalla pürüzsüzleşene dek sevgiyle ezelim.",
-        "en": "Steam or boil in a little water until fully soft, then mash well with a fork."
+        "tr": "Az miktarda suyla ya da buharda tamamen yumuşayana kadar pişirin.",
+        "en": "Cook with a little water or steam until completely soft."
+      },
+      {
+        "tr": "Gerekirse biraz daha su ekleyip pürüzsüz bir püre haline getirin.",
+        "en": "Add a little more water if needed and blend into a smooth puree."
       }
     ],
-    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/sebze%2Fsebze_002_1785096962075_1200x675.webp?alt=media&token=b2cf4133-553c-4c33-bf7c-1d462f6dae2c"
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/sebze%2Fsebze_002_1797599008076_1200x675.webp?alt=media&token=35b983d1-608f-4b11-8429-bc0a2a6e8dca"
   },
   {
     "id": "sebze_003",
@@ -266,46 +282,50 @@
   {
     "id": "sebze_007",
     "title": {
-      "tr": "Şifa Dolu Tatlı Patates Püresi",
-      "en": "Sweet Potato Puree"
+      "tr": "Kadifemsi Pancar Püresi",
+      "en": "Velvety Beet Puree"
     },
     "description": {
-      "tr": "Normal patatese göre lif oranı daha yüksek, kendinden tatlı yapısıyla bebeklerin favorisi tatlı patates püresi.",
-      "en": "A high-fiber sweet potato puree with a naturally sweet taste that quickly becomes a baby favorite."
+      "tr": "Bebekler için tek malzemeyle hazırlanan, yumuşacık kıvamlı pancar püresi.",
+      "en": "A single-ingredient, soft beet puree for babies."
     },
     "category": 2,
     "ingredients": [
       {
-        "amount": 0.5,
+        "amount": 60,
         "unit": {
-          "tr": "adet",
-          "en": "pcs"
+          "tr": "g",
+          "en": "g"
         },
         "baseName": {
-          "tr": "tatlı patates",
-          "en": "sweet potato"
+          "tr": "pancar",
+          "en": "beet"
         },
         "shoppingLabel": {
-          "tr": "Tatlı Patates",
-          "en": "Sweet Potato"
+          "tr": "pancar",
+          "en": "beet"
         }
       }
     ],
-    "preparationTime": 18,
-    "calories": 65,
+    "preparationTime": 20,
+    "calories": 26,
     "suitableAgeInMonths": 6,
     "allergicIngredients": [],
     "instructions": [
       {
-        "tr": "Tatlı patatesimizi anne özeniyle soyup dilimleyelim, buharda içi lokum gibi yumuşayana kadar pişmeye bırakalım.",
-        "en": "Peel and slice the sweet potato, then steam it until tender."
+        "tr": "Pancarı soyup küçük parçalara ayırın ve buharda tamamen yumuşayana kadar pişirin.",
+        "en": "Peel the beet, cut it into small pieces, and steam until completely soft."
       },
       {
-        "tr": "Yumuşacık pişen patatesleri çatalla pürüzsüz olana dek ezip, oda sıcaklığına geldiğinde minişimize keyifle sunalım.",
-        "en": "Mash until perfectly smooth and serve at room temperature."
+        "tr": "Pürüzsüz olana kadar ezin; gerekirse az miktarda anne sütü, mama ya da kaynatılıp soğutulmuş su ile inceltin.",
+        "en": "Mash until smooth; thin with a little breast milk, formula, or boiled and cooled water if needed."
+      },
+      {
+        "tr": "Ilık halde bebeğinize küçük bir porsiyon olarak sunun.",
+        "en": "Serve warm in a small portion for your baby."
       }
     ],
-    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/sebze%2Fsebze_007_1785097454025_1200x675.webp?alt=media&token=c53170bd-6559-493f-86ac-6d5636a9368c"
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/sebze%2Fsebze_007_1797599024687_1200x675.webp?alt=media&token=5a93d7e5-77ee-470d-9034-93d8d85a3664"
   },
   {
     "id": "sebze_008",
