@@ -5,8 +5,8 @@
     "category": {"tr": "Güvenlik", "en": "Safety"},
     "colorHex": "#FF8A8A",
     "description": {
-      "tr": "Yeni besinleri tek tek verin.\n3 gün boyunca reaksiyon gözlemleyin.",
-      "en": "Introduce foods one by one.\nObserve for 3 days for reactions."
+      "tr": "Yeni besinleri tek tek verin.\n3 gün boyunca reaksiyon gözlemleyin.\nAlerjen gıdalarda bu kural özellikle önemlidir.",
+      "en": "Introduce foods one by one.\nObserve for 3 days for reactions.\nEspecially important for allergenic foods."
     }
   },
   {
@@ -25,8 +25,88 @@
     "category": {"tr": "Güvenlik", "en": "Safety"},
     "colorHex": "#FF8A8A",
     "description": {
-      "tr": "Ellerinizi ve malzemeleri temiz tutun.\nGıdaları iyi yıkayın.",
-      "en": "Keep hands and tools clean.\nWash foods properly."
+      "tr": "Ellerinizi ve malzemeleri temiz tutun.\nGıdaları iyi yıkayın.\nÇiğ et için ayrı kesme tahtası kullanın.",
+      "en": "Keep hands and tools clean.\nWash foods properly.\nUse a separate board for raw meat."
+    }
+  },
+  {
+    "id": "info_131",
+    "title": {"tr": "1 Yaşından Önce Bal Yok", "en": "No Honey Before 1"},
+    "category": {"tr": "Güvenlik", "en": "Safety"},
+    "colorHex": "#FF8A8A",
+    "description": {
+      "tr": "1 yaşından önce bal vermeyin.\nBebek botulizmi riski taşır.\nTadımlık miktar bile verilmemeli.",
+      "en": "Do not give honey before age 1.\nIt carries a risk of infant botulism.\nNot even a small taste."
+    }
+  },
+  {
+    "id": "info_132",
+    "title": {"tr": "Tuz Eklemeyin", "en": "No Added Salt"},
+    "category": {"tr": "Güvenlik", "en": "Safety"},
+    "colorHex": "#FF8A8A",
+    "description": {
+      "tr": "Bebek yemeğine tuz eklemeyin.\nBöbrekleri henüz hazır değil.\nBulyon ve hazır soslardan kaçının.",
+      "en": "Do not add salt to baby food.\nBaby's kidneys aren't ready yet.\nAvoid stock cubes and ready sauces."
+    }
+  },
+  {
+    "id": "info_133",
+    "title": {"tr": "Şeker Eklemeyin", "en": "No Added Sugar"},
+    "category": {"tr": "Güvenlik", "en": "Safety"},
+    "colorHex": "#FF8A8A",
+    "description": {
+      "tr": "Yemeklere şeker eklemeyin.\nDiş çürüğü riskini artırır.\nMeyve doğal tatlılık sağlar.",
+      "en": "Do not add sugar to food.\nIt raises the risk of tooth decay.\nFruit adds natural sweetness."
+    }
+  },
+  {
+    "id": "info_134",
+    "title": {"tr": "Bütün Kuruyemiş Yok", "en": "No Whole Nuts"},
+    "category": {"tr": "Güvenlik", "en": "Safety"},
+    "colorHex": "#FF8A8A",
+    "description": {
+      "tr": "Bütün kuruyemiş vermeyin.\n5 yaşına kadar boğulma riski taşır.\nToz ya da pürüzsüz ezme olarak sunun.",
+      "en": "Do not give whole nuts.\nThey are a choking risk until age 5.\nServe ground or as smooth butter."
+    }
+  },
+  {
+    "id": "info_135",
+    "title": {"tr": "Yuvarlak Gıdaları Bölün", "en": "Quarter Round Foods"},
+    "category": {"tr": "Güvenlik", "en": "Safety"},
+    "colorHex": "#FF8A8A",
+    "description": {
+      "tr": "Üzüm ve çeri domatesi dörde bölün.\nUzunlamasına kesin.\nYuvarlak şekil boğulma riski taşır.",
+      "en": "Quarter grapes and cherry tomatoes.\nCut them lengthwise.\nRound shapes are a choking risk."
+    }
+  },
+  {
+    "id": "info_136",
+    "title": {"tr": "Öğürme Normaldir", "en": "Gagging Is Normal"},
+    "category": {"tr": "Güvenlik", "en": "Safety"},
+    "colorHex": "#FF8A8A",
+    "description": {
+      "tr": "Öğürme öğrenmenin bir parçasıdır.\nBoğulma ise sessizdir.\nBebek ilk yardımını öğrenin.",
+      "en": "Gagging is part of learning.\nChoking, however, is silent.\nLearn infant first aid."
+    }
+  },
+  {
+    "id": "info_137",
+    "title": {"tr": "Gözetim Şart", "en": "Always Supervise"},
+    "category": {"tr": "Güvenlik", "en": "Safety"},
+    "colorHex": "#FF8A8A",
+    "description": {
+      "tr": "Yemek yerken bebeği yalnız bırakmayın.\nDik oturur pozisyonda besleyin.\nAraç koltuğunda beslemeyin.",
+      "en": "Never leave baby alone while eating.\nFeed in an upright sitting position.\nAvoid feeding in a car seat."
+    }
+  },
+  {
+    "id": "info_138",
+    "title": {"tr": "İyice Pişirin", "en": "Cook Thoroughly"},
+    "category": {"tr": "Güvenlik", "en": "Safety"},
+    "colorHex": "#FF8A8A",
+    "description": {
+      "tr": "Et ve tavuğu iyice pişirin.\nYumurtanın sarısı katılaşmalı.\nÇiğ deniz ürünü vermeyin.",
+      "en": "Cook meat and chicken thoroughly.\nEgg yolks should be firm.\nDo not give raw seafood."
     }
   },
 
@@ -36,8 +116,8 @@
     "category": {"tr": "Beslenme", "en": "Nutrition"},
     "colorHex": "#4A90E2",
     "description": {
-      "tr": "Kırmızı et ve yumurta demir içerir.\nDüzenli tüketim önemlidir.",
-      "en": "Meat and eggs contain iron.\nRegular intake is important."
+      "tr": "Kırmızı et ve yumurta demir içerir.\nDüzenli tüketim önemlidir.\nMercimek ve nohut da iyi kaynaktır.",
+      "en": "Meat and eggs contain iron.\nRegular intake is important.\nLentils and chickpeas are good sources too."
     }
   },
   {
@@ -46,8 +126,8 @@
     "category": {"tr": "Beslenme", "en": "Nutrition"},
     "colorHex": "#4A90E2",
     "description": {
-      "tr": "Demir emilimi için C vitamini ekleyin.\nSebzelerle birlikte verin.",
-      "en": "Add vitamin C for iron absorption.\nServe with vegetables."
+      "tr": "Demir emilimi için C vitamini ekleyin.\nSebzelerle birlikte verin.\nBrokoli, biber ve portakal iyi kaynaktır.",
+      "en": "Add vitamin C for iron absorption.\nServe with vegetables.\nBroccoli, peppers and oranges are good sources."
     }
   },
   {
@@ -66,8 +146,8 @@
     "category": {"tr": "Beslenme", "en": "Nutrition"},
     "colorHex": "#4A90E2",
     "description": {
-      "tr": "Katkısız yoğurt tercih edin.\nEv yapımı en sağlıklısıdır.",
-      "en": "Choose additive-free yogurt.\nHomemade is best."
+      "tr": "Katkısız, şekersiz yoğurt tercih edin.\nEvde yaparken pastörize süt kullanın.",
+      "en": "Choose plain, unsweetened yogurt.\nUse pasteurized milk when making it at home."
     }
   },
   {
@@ -76,8 +156,58 @@
     "category": {"tr": "Beslenme", "en": "Nutrition"},
     "colorHex": "#4A90E2",
     "description": {
-      "tr": "Ek gıdayla birlikte su verin.\nAz miktar yeterlidir.",
-      "en": "Offer water with solids.\nSmall amounts are enough."
+      "tr": "Ek gıdayla birlikte su verin.\nAz miktar yeterlidir.\n6 aydan önce ek su gerekmez.",
+      "en": "Offer water with solids.\nSmall amounts are enough.\nNo extra water is needed before 6 months."
+    }
+  },
+  {
+    "id": "info_139",
+    "title": {"tr": "İnek Sütü", "en": "Cow's Milk"},
+    "category": {"tr": "Beslenme", "en": "Nutrition"},
+    "colorHex": "#4A90E2",
+    "description": {
+      "tr": "1 yaşından önce içecek olarak vermeyin.\nYemeklerde az miktar kullanılabilir.\nAna süt anne sütü veya mama olmalı.",
+      "en": "Not as a main drink before age 1.\nSmall amounts are fine in cooking.\nBreast milk or formula stays the main milk."
+    }
+  },
+  {
+    "id": "info_140",
+    "title": {"tr": "Meyve Suyu Yerine Meyve", "en": "Fruit, Not Juice"},
+    "category": {"tr": "Beslenme", "en": "Nutrition"},
+    "colorHex": "#4A90E2",
+    "description": {
+      "tr": "1 yaşından önce meyve suyu vermeyin.\nMeyveyi ezerek ya da parça sunun.\nLif ve doygunluk sağlar.",
+      "en": "Avoid fruit juice before age 1.\nServe fruit mashed or in pieces.\nProvides fiber and fullness."
+    }
+  },
+  {
+    "id": "info_141",
+    "title": {"tr": "Çay ve Kahve Yok", "en": "No Tea or Coffee"},
+    "category": {"tr": "Beslenme", "en": "Nutrition"},
+    "colorHex": "#4A90E2",
+    "description": {
+      "tr": "Bebeklere çay ve kahve vermeyin.\nÇay demir emilimini azaltır.\nSu ve süt yeterlidir.",
+      "en": "No tea or coffee for babies.\nTea reduces iron absorption.\nWater and milk are enough."
+    }
+  },
+  {
+    "id": "info_142",
+    "title": {"tr": "Tam Yağlı Ürünler", "en": "Full-Fat Dairy"},
+    "category": {"tr": "Beslenme", "en": "Nutrition"},
+    "colorHex": "#4A90E2",
+    "description": {
+      "tr": "Tam yağlı yoğurt ve peynir seçin.\nBüyüme için enerji gerekir.\nAz yağlı ürünler 2 yaşından önce önerilmez.",
+      "en": "Choose full-fat yogurt and cheese.\nGrowth needs energy.\nLow-fat products aren't advised before 2."
+    }
+  },
+  {
+    "id": "info_143",
+    "title": {"tr": "Renkli Tabak", "en": "Colorful Plate"},
+    "category": {"tr": "Beslenme", "en": "Nutrition"},
+    "colorHex": "#4A90E2",
+    "description": {
+      "tr": "Farklı renk ve tatlar sunun.\nÇeşitlilik besin dengesini sağlar.\nSeçici yemeyi azaltabilir.",
+      "en": "Offer different colors and flavors.\nVariety balances nutrients.\nMay reduce picky eating."
     }
   },
 
@@ -87,8 +217,8 @@
     "category": {"tr": "Gelişim", "en": "Development"},
     "colorHex": "#81C784",
     "description": {
-      "tr": "8. aydan sonra parmak gıdalar verin.\nMotor becerileri geliştirir.",
-      "en": "Introduce finger foods after 8 months.\nImproves motor skills."
+      "tr": "6. aydan itibaren yumuşak parmak gıdalar verin.\nMotor becerileri geliştirir.",
+      "en": "Offer soft finger foods from 6 months.\nImproves motor skills."
     }
   },
   {
@@ -107,8 +237,8 @@
     "category": {"tr": "Gelişim", "en": "Development"},
     "colorHex": "#81C784",
     "description": {
-      "tr": "Kıvamı zamanla artırın.\nÇiğneme becerisi gelişir.",
-      "en": "Increase texture gradually.\nSupports chewing."
+      "tr": "Kıvamı zamanla artırın.\nÇiğneme becerisi gelişir.\nPüre aşamasında çok uzun kalmayın.",
+      "en": "Increase texture gradually.\nSupports chewing.\nDon't stay on purees for too long."
     }
   },
   {
@@ -148,8 +278,8 @@
     "category": {"tr": "Hazırlık", "en": "Preparation"},
     "colorHex": "#FFD54F",
     "description": {
-      "tr": "Sebzeleri buharda pişirin.\nBesin değeri korunur.",
-      "en": "Steam vegetables.\nPreserves nutrients."
+      "tr": "Sebzeleri buharda pişirin.\nBesin değeri korunur.\nÇatalla kolayca ezilene kadar pişirin.",
+      "en": "Steam vegetables.\nPreserves nutrients.\nCook until easily mashed with a fork."
     }
   },
   {
@@ -168,8 +298,8 @@
     "category": {"tr": "Hazırlık", "en": "Preparation"},
     "colorHex": "#FFD54F",
     "description": {
-      "tr": "Artan yemekleri uygun saklayın.\nTekrar ısıtırken dikkat edin.",
-      "en": "Store leftovers properly.\nReheat carefully."
+      "tr": "Artan yemekleri uygun saklayın.\nTekrar ısıtırken dikkat edin.\nYemeği yalnızca bir kez tekrar ısıtın.",
+      "en": "Store leftovers properly.\nReheat carefully.\nReheat food only once."
     }
   },
   {
@@ -182,6 +312,36 @@
       "en": "Use blender for texture.\nAvoid over-processing."
     }
   },
+  {
+    "id": "info_144",
+    "title": {"tr": "Buzdolabı ve Dondurucu", "en": "Fridge & Freezer"},
+    "category": {"tr": "Hazırlık", "en": "Preparation"},
+    "colorHex": "#FFD54F",
+    "description": {
+      "tr": "Yemeği 1-2 saat içinde soğutun.\nBuzdolabında en fazla 2 gün saklayın.\nDonmuş yemeği buzdolabında çözdürün.",
+      "en": "Cool food within 1-2 hours.\nKeep in the fridge for up to 2 days.\nThaw frozen food in the fridge."
+    }
+  },
+  {
+    "id": "info_145",
+    "title": {"tr": "Sıcaklık Kontrolü", "en": "Check the Temperature"},
+    "category": {"tr": "Hazırlık", "en": "Preparation"},
+    "colorHex": "#FFD54F",
+    "description": {
+      "tr": "Isıttığınız yemeği iyice karıştırın.\nMikrodalga sıcak noktalar bırakabilir.\nVermeden önce sıcaklığını kontrol edin.",
+      "en": "Stir reheated food well.\nMicrowaves can leave hot spots.\nCheck the temperature before serving."
+    }
+  },
+  {
+    "id": "info_146",
+    "title": {"tr": "Porsiyon Dondurma", "en": "Freeze in Portions"},
+    "category": {"tr": "Hazırlık", "en": "Preparation"},
+    "colorHex": "#FFD54F",
+    "description": {
+      "tr": "Püreleri buz kalıbında dondurun.\nGerektiği kadarını çözdürün.\nÇözülen yemeği yeniden dondurmayın.",
+      "en": "Freeze purees in ice cube trays.\nThaw only what you need.\nDo not refreeze thawed food."
+    }
+  },
 
   {
     "id": "info_121",
@@ -189,8 +349,8 @@
     "category": {"tr": "Davranış", "en": "Behavior"},
     "colorHex": "#F48FB1",
     "description": {
-      "tr": "Bebek istemiyorsa zorlamayın.\nİştah değişebilir.",
-      "en": "Do not force feeding.\nAppetite varies."
+      "tr": "Bebek istemiyorsa zorlamayın.\nİştah değişebilir.\nTokluk sinyallerine saygı gösterin.",
+      "en": "Do not force feeding.\nAppetite varies.\nRespect fullness cues."
     }
   },
   {
@@ -209,8 +369,8 @@
     "category": {"tr": "Davranış", "en": "Behavior"},
     "colorHex": "#F48FB1",
     "description": {
-      "tr": "Reddedilen gıdayı tekrar sunun.\nZamanla kabul edebilir.",
-      "en": "Retry rejected foods.\nAcceptance may improve."
+      "tr": "Reddedilen gıdayı tekrar sunun.\nZamanla kabul edebilir.\nKabul etmesi 8-15 deneme sürebilir.",
+      "en": "Retry rejected foods.\nAcceptance may improve.\nAcceptance can take 8-15 tries."
     }
   },
   {
@@ -231,6 +391,26 @@
     "description": {
       "tr": "Siz de sağlıklı beslenin.\nBebek sizi taklit eder.",
       "en": "Eat healthy yourself.\nBaby imitates you."
+    }
+  },
+  {
+    "id": "info_147",
+    "title": {"tr": "Aile Sofrası", "en": "Family Meals"},
+    "category": {"tr": "Davranış", "en": "Behavior"},
+    "colorHex": "#F48FB1",
+    "description": {
+      "tr": "Mümkünse birlikte yemek yiyin.\nBebek sofrada gözlemleyerek öğrenir.\nSosyal beceriler gelişir.",
+      "en": "Eat together when you can.\nBaby learns by watching.\nSocial skills develop."
+    }
+  },
+  {
+    "id": "info_148",
+    "title": {"tr": "Dağınıklığa İzin Verin", "en": "Allow the Mess"},
+    "category": {"tr": "Davranış", "en": "Behavior"},
+    "colorHex": "#F48FB1",
+    "description": {
+      "tr": "Yemekle oynamak öğrenmedir.\nDokunmak dokulara alışmayı sağlar.\nÖnlük ve yer örtüsü işinizi kolaylaştırır.",
+      "en": "Playing with food is learning.\nTouch helps with new textures.\nA bib and floor mat make it easier."
     }
   },
 
@@ -282,6 +462,200 @@
     "description": {
       "tr": "Güne kahvaltıyla başlayın.\nEnerji sağlar.",
       "en": "Start with breakfast.\nProvides energy."
+    }
+  },
+
+  {
+    "id": "info_149",
+    "title": {"tr": "Ne Zaman Başlanır?", "en": "When to Start?"},
+    "category": {"tr": "Ek Gıdaya Başlangıç", "en": "First Foods"},
+    "colorHex": "#9CCC65",
+    "description": {
+      "tr": "Ek gıdaya 6. ay civarında başlanır.\n4. aydan önce başlanmamalı.\nErken başlamak için doktora danışın.",
+      "en": "Solids start at around 6 months.\nNot before 4 months.\nAsk your doctor before starting early."
+    }
+  },
+  {
+    "id": "info_150",
+    "title": {"tr": "Hazır Olma Belirtileri", "en": "Signs of Readiness"},
+    "category": {"tr": "Ek Gıdaya Başlangıç", "en": "First Foods"},
+    "colorHex": "#9CCC65",
+    "description": {
+      "tr": "Desteksiz oturup başını dik tutar.\nYiyeceği görüp ağzına götürebilir.\nYiyeceği dili ile geri itmeden yutar.",
+      "en": "Sits up and holds head steady.\nCan see food and bring it to mouth.\nSwallows food instead of pushing it out."
+    }
+  },
+  {
+    "id": "info_151",
+    "title": {"tr": "Süt Devam Ediyor", "en": "Milk Still Matters"},
+    "category": {"tr": "Ek Gıdaya Başlangıç", "en": "First Foods"},
+    "colorHex": "#9CCC65",
+    "description": {
+      "tr": "Anne sütü veya mama devam eder.\nİlk yıl ana besin kaynağıdır.\nEk gıda sütü tamamlar.",
+      "en": "Breast milk or formula continues.\nIt's the main source in year one.\nSolids complement milk."
+    }
+  },
+  {
+    "id": "info_152",
+    "title": {"tr": "Az Miktarla Başlayın", "en": "Start Small"},
+    "category": {"tr": "Ek Gıdaya Başlangıç", "en": "First Foods"},
+    "colorHex": "#9CCC65",
+    "description": {
+      "tr": "İlk günlerde birkaç kaşık yeterlidir.\nMiktarı bebeğin iştahı belirler.\nAmaç tatları tanımaktır.",
+      "en": "A few spoonfuls are enough at first.\nLet baby's appetite lead.\nThe goal is to explore tastes."
+    }
+  },
+  {
+    "id": "info_153",
+    "title": {"tr": "Bardakla Tanışma", "en": "Introduce a Cup"},
+    "category": {"tr": "Ek Gıdaya Başlangıç", "en": "First Foods"},
+    "colorHex": "#9CCC65",
+    "description": {
+      "tr": "6. aydan itibaren bardak deneyin.\nAçık ya da akıtmaz bardak seçin.\nYemekle birlikte su yudumlatın.",
+      "en": "Offer a cup from 6 months.\nChoose an open or free-flow cup.\nOffer sips of water with meals."
+    }
+  },
+
+  {
+    "id": "info_154",
+    "title": {"tr": "Alerjenleri Geciktirmeyin", "en": "Don't Delay Allergens"},
+    "category": {"tr": "Alerjenler", "en": "Allergens"},
+    "colorHex": "#FFB74D",
+    "description": {
+      "tr": "Alerjenler 6. ay civarında tanıtılabilir.\nGeciktirmek riski azaltmaz.\nHer seferinde tek bir alerjen verin.",
+      "en": "Allergens can start at around 6 months.\nDelaying doesn't lower the risk.\nIntroduce one allergen at a time."
+    }
+  },
+  {
+    "id": "info_155",
+    "title": {"tr": "Sık Görülen Alerjenler", "en": "Common Allergens"},
+    "category": {"tr": "Alerjenler", "en": "Allergens"},
+    "colorHex": "#FFB74D",
+    "description": {
+      "tr": "Yumurta, inek sütü, yer fıstığı.\nAğaç yemişleri, susam, buğday.\nSoya ve deniz ürünleri.",
+      "en": "Egg, cow's milk, peanut.\nTree nuts, sesame, wheat.\nSoy, fish and shellfish."
+    }
+  },
+  {
+    "id": "info_156",
+    "title": {"tr": "Günün Erken Saatinde", "en": "Earlier in the Day"},
+    "category": {"tr": "Alerjenler", "en": "Allergens"},
+    "colorHex": "#FFB74D",
+    "description": {
+      "tr": "Yeni alerjeni sabah ya da öğlen verin.\nGün içinde reaksiyonu izleyebilirsiniz.\nÇok küçük miktarla başlayın.",
+      "en": "Offer new allergens in the morning or midday.\nYou can watch for reactions during the day.\nStart with a very small amount."
+    }
+  },
+  {
+    "id": "info_157",
+    "title": {"tr": "Reaksiyon Belirtileri", "en": "Signs of a Reaction"},
+    "category": {"tr": "Alerjenler", "en": "Allergens"},
+    "colorHex": "#FFB74D",
+    "description": {
+      "tr": "Kızarıklık, kurdeşen, kusma olabilir.\nDudak ve yüzde şişlik görülebilir.\nNefes darlığında hemen 112'yi arayın.",
+      "en": "Redness, hives or vomiting may occur.\nLips and face may swell.\nCall emergency services if breathing is hard."
+    }
+  },
+  {
+    "id": "info_158",
+    "title": {"tr": "Düzenli Devam Edin", "en": "Keep It Regular"},
+    "category": {"tr": "Alerjenler", "en": "Allergens"},
+    "colorHex": "#FFB74D",
+    "description": {
+      "tr": "Tolere edilen alerjeni düzenli verin.\nHaftada birkaç kez sürdürün.\nAra vermek toleransı azaltabilir.",
+      "en": "Keep giving tolerated allergens.\nOffer them a few times a week.\nLong breaks may reduce tolerance."
+    }
+  },
+  {
+    "id": "info_159",
+    "title": {"tr": "Egzama Varsa", "en": "If Baby Has Eczema"},
+    "category": {"tr": "Alerjenler", "en": "Allergens"},
+    "colorHex": "#FFB74D",
+    "description": {
+      "tr": "Şiddetli egzamada alerji riski artar.\nAlerjen vermeden önce doktora danışın.\nPlanı birlikte yapın.",
+      "en": "Severe eczema raises allergy risk.\nAsk your doctor before allergens.\nMake a plan together."
+    }
+  },
+
+  {
+    "id": "info_160",
+    "title": {"tr": "6 Ay", "en": "6 Months"},
+    "category": {"tr": "Yaşa Göre", "en": "By Age"},
+    "colorHex": "#9575CD",
+    "description": {
+      "tr": "Pürüzsüz ve ezilmiş kıvamlar.\nGünde 1-2 öğün, birkaç kaşık.\nSüt ana besin olmaya devam eder.",
+      "en": "Smooth and mashed textures.\n1-2 meals a day, a few spoonfuls.\nMilk remains the main food."
+    }
+  },
+  {
+    "id": "info_161",
+    "title": {"tr": "7-8 Ay", "en": "7-8 Months"},
+    "category": {"tr": "Yaşa Göre", "en": "By Age"},
+    "colorHex": "#9575CD",
+    "description": {
+      "tr": "Küçük topaklı, ezilmiş kıvamlar.\nGünde 2-3 öğün.\nYeni tat ve dokular ekleyin.",
+      "en": "Mashed textures with soft lumps.\n2-3 meals a day.\nAdd new tastes and textures."
+    }
+  },
+  {
+    "id": "info_162",
+    "title": {"tr": "9-11 Ay", "en": "9-11 Months"},
+    "category": {"tr": "Yaşa Göre", "en": "By Age"},
+    "colorHex": "#9575CD",
+    "description": {
+      "tr": "İnce doğranmış yumuşak parçalar.\nGünde 3 öğün ve 1-2 ara öğün.\nKendi kendine yemeyi destekleyin.",
+      "en": "Finely chopped soft pieces.\n3 meals and 1-2 snacks a day.\nEncourage self-feeding."
+    }
+  },
+  {
+    "id": "info_163",
+    "title": {"tr": "12 Ay ve Sonrası", "en": "12 Months and Up"},
+    "category": {"tr": "Yaşa Göre", "en": "By Age"},
+    "colorHex": "#9575CD",
+    "description": {
+      "tr": "Aile sofrasına geçiş başlar.\nTuzsuz aile yemekleri verilebilir.\nİnek sütü içecek olarak verilebilir.",
+      "en": "Moving to family meals begins.\nUnsalted family food is fine.\nCow's milk can be a main drink."
+    }
+  },
+
+  {
+    "id": "info_164",
+    "title": {"tr": "Kabızlık", "en": "Constipation"},
+    "category": {"tr": "Sağlık", "en": "Health"},
+    "colorHex": "#4DB6AC",
+    "description": {
+      "tr": "Su ve lifli besinleri artırın.\nErik, armut ve kayısı yardımcı olur.\nSürerse doktora başvurun.",
+      "en": "Increase water and fiber.\nPrunes, pears and apricots help.\nSee a doctor if it persists."
+    }
+  },
+  {
+    "id": "info_165",
+    "title": {"tr": "Hastalıkta Beslenme", "en": "Feeding When Sick"},
+    "category": {"tr": "Sağlık", "en": "Health"},
+    "colorHex": "#4DB6AC",
+    "description": {
+      "tr": "Hastayken iştah azalabilir.\nSıvı alımına özen gösterin.\nİyileşince iştah geri döner.",
+      "en": "Appetite may drop when sick.\nFocus on fluids.\nAppetite returns with recovery."
+    }
+  },
+  {
+    "id": "info_166",
+    "title": {"tr": "Diş Bakımı", "en": "Tooth Care"},
+    "category": {"tr": "Sağlık", "en": "Health"},
+    "colorHex": "#4DB6AC",
+    "description": {
+      "tr": "İlk dişle fırçalamaya başlayın.\nPirinç tanesi kadar florürlü macun yeterli.\nBiberonla uyutmaktan kaçının.",
+      "en": "Start brushing with the first tooth.\nA rice-grain smear of fluoride paste.\nAvoid putting baby to bed with a bottle."
+    }
+  },
+  {
+    "id": "info_167",
+    "title": {"tr": "D Vitamini", "en": "Vitamin D"},
+    "category": {"tr": "Sağlık", "en": "Health"},
+    "colorHex": "#4DB6AC",
+    "description": {
+      "tr": "Anne sütü alan bebeğe genellikle önerilir.\nDoz ve süreyi doktorunuz belirler.\nDüzenli kontrolleri aksatmayın.",
+      "en": "Usually advised for breastfed babies.\nYour doctor sets the dose and duration.\nKeep up regular checkups."
     }
   }
 ]
