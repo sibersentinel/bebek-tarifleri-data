@@ -1628,5 +1628,1064 @@
       }
     ],
     "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/kahvalti%2Fkahvalti_020_1785312577156_1200x675.webp?alt=media&token=e4194519-c40b-46af-ba34-9d561faabf5b"
+  },
+  {
+    "id": "kahvalti_021",
+    "title": {
+      "tr": "Domatesli Yumuşak Menemen",
+      "en": "Soft Turkish Menemen"
+    },
+    "description": {
+      "tr": "Tatlı biberli, acısız ve iyi pişmiş bir ev menemeni.",
+      "en": "A mild home-style menemen with sweet pepper and fully cooked egg."
+    },
+    "category": 8,
+    "ingredients": [
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      },
+      {
+        "amount": 0.25,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "kırmızı tatlı biber",
+          "en": "sweet red pepper"
+        },
+        "shoppingLabel": {
+          "tr": "kırmızı tatlı biber",
+          "en": "sweet red pepper"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yumurta",
+          "en": "egg"
+        },
+        "shoppingLabel": {
+          "tr": "yumurta",
+          "en": "egg"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      }
+    ],
+    "preparationTime": 15,
+    "calories": 135,
+    "suitableAgeInMonths": 18,
+    "allergicIngredients": [
+      {
+        "tr": "domates",
+        "en": "tomato"
+      },
+      {
+        "tr": "yumurta",
+        "en": "egg"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Domatesin ve biberin kabuğunu soyup ikisini de küçük küçük doğrayın.",
+        "en": "Peel the tomato and pepper and dice both finely."
+      },
+      {
+        "tr": "Biberi zeytinyağında kısık ateşte yumuşatın, domatesi ekleyip suyunu çekene kadar pişirin.",
+        "en": "Soften the pepper in the olive oil over low heat, add the tomato and cook until the juices reduce."
+      },
+      {
+        "tr": "Çırpılmış yumurtayı ekleyin; akışkan yer kalmayana kadar karıştırarak pişirin.",
+        "en": "Add the beaten egg and stir until no runny parts remain."
+      },
+      {
+        "tr": "Ilıtıp kaşıkla servis edin.",
+        "en": "Cool until warm and serve with a spoon."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/kahvalti%2Fkahvalti_021_1798071909791_1200x675.webp?alt=media&token=1166bf0f-273f-4337-9333-d795180092d5"
+  },
+  {
+    "id": "kahvalti_022",
+    "title": {
+      "tr": "Maydanozlu Peynirli Yumurtalı Ekmek",
+      "en": "Parsley and Cheese Egg Bread"
+    },
+    "description": {
+      "tr": "Elde tutması kolay, içi yumuşak kahvaltı dilimleri.",
+      "en": "Soft-centred breakfast slices that are easy to hold."
+    },
+    "category": 8,
+    "ingredients": [
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "dilim",
+          "en": "slice"
+        },
+        "baseName": {
+          "tr": "tam buğday ekmeği",
+          "en": "whole wheat bread"
+        },
+        "shoppingLabel": {
+          "tr": "tam buğday ekmeği",
+          "en": "whole wheat bread"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yumurta",
+          "en": "egg"
+        },
+        "shoppingLabel": {
+          "tr": "yumurta",
+          "en": "egg"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pastörize süt",
+          "en": "pasteurized milk"
+        },
+        "shoppingLabel": {
+          "tr": "pastörize süt",
+          "en": "pasteurized milk"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "tuzsuz lor peyniri",
+          "en": "unsalted curd cheese"
+        },
+        "shoppingLabel": {
+          "tr": "tuzsuz lor peyniri",
+          "en": "unsalted curd cheese"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "maydanoz",
+          "en": "parsley"
+        },
+        "shoppingLabel": {
+          "tr": "maydanoz",
+          "en": "parsley"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      }
+    ],
+    "preparationTime": 15,
+    "calories": 215,
+    "suitableAgeInMonths": 19,
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "yumurta",
+        "en": "egg"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Yumurtayı süt, lor ve ince kıyılmış maydanozla çırpın.",
+        "en": "Whisk the egg with the milk, curd cheese and finely chopped parsley."
+      },
+      {
+        "tr": "Ekmeği karışımda iki yüzü de yumuşayana kadar bekletin.",
+        "en": "Soak the bread until both sides are soft."
+      },
+      {
+        "tr": "Zeytinyağı sürülmüş tavada kısık ateşte, içi tamamen pişene kadar iki yüzünü pişirin.",
+        "en": "Cook both sides in a lightly oiled pan over low heat until fully set inside."
+      },
+      {
+        "tr": "Sert kabuklarını alın, parmak kalınlığında şeritler kesip ılık verin.",
+        "en": "Remove hard crusts, cut into finger-width strips and serve warm."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/kahvalti%2Fkahvalti_022_1798071914101_1200x675.webp?alt=media&token=1baf8e87-776b-4567-a6f4-efd7add3331a"
+  },
+  {
+    "id": "kahvalti_023",
+    "title": {
+      "tr": "Ispanaklı Lorlu Ev Gözlemesi",
+      "en": "Homemade Spinach and Curd Cheese Gözleme"
+    },
+    "description": {
+      "tr": "Mayasız hamurla açılan, içi bol yeşillikli yumuşak gözleme.",
+      "en": "Soft, yeast-free gözleme filled with plenty of greens."
+    },
+    "category": 8,
+    "ingredients": [
+      {
+        "amount": 6,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "tam buğday unu",
+          "en": "whole wheat flour"
+        },
+        "shoppingLabel": {
+          "tr": "tam buğday unu",
+          "en": "whole wheat flour"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        },
+        "shoppingLabel": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        }
+      },
+      {
+        "amount": 50,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "ıspanak",
+          "en": "spinach"
+        },
+        "shoppingLabel": {
+          "tr": "ıspanak",
+          "en": "spinach"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "tuzsuz lor peyniri",
+          "en": "unsalted curd cheese"
+        },
+        "shoppingLabel": {
+          "tr": "tuzsuz lor peyniri",
+          "en": "unsalted curd cheese"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      }
+    ],
+    "preparationTime": 30,
+    "calories": 160,
+    "suitableAgeInMonths": 20,
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Un ve yoğurdu yumuşak bir hamur olana kadar yoğurup 10 dakika dinlendirin.",
+        "en": "Knead the flour and yogurt into a soft dough and rest for 10 minutes."
+      },
+      {
+        "tr": "Ispanağı yıkayıp ince kıyın, tavada suyunu çekene kadar pişirip lorla karıştırın.",
+        "en": "Wash and finely chop the spinach, cook until dry and mix with the curd cheese."
+      },
+      {
+        "tr": "Hamuru ince açın, yarısına içi yayıp kapatın ve kenarlarını bastırın.",
+        "en": "Roll the dough thin, spread the filling on one half, fold and press the edges."
+      },
+      {
+        "tr": "Tavada iki yüzünü pişirin, sıcakken zeytinyağı sürüp yumuşatın.",
+        "en": "Cook both sides in a pan and brush with the olive oil while hot to keep it soft."
+      },
+      {
+        "tr": "Küçük kareler kesip ılık servis edin.",
+        "en": "Cut into small squares and serve warm."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 2 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 2 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/kahvalti%2Fkahvalti_023_1798071917153_1200x675.webp?alt=media&token=3b83f597-3437-4771-93c8-04ccd860ad94"
+  },
+  {
+    "id": "kahvalti_024",
+    "title": {
+      "tr": "Yoğurtlu Peynirli Mini Poğaça",
+      "en": "Mini Yogurt and Cheese Poğaça"
+    },
+    "description": {
+      "tr": "Mayasız, yumuşacık ve dışarıya da götürülebilen mini poğaçalar.",
+      "en": "Soft, yeast-free mini buns that travel well."
+    },
+    "category": 8,
+    "ingredients": [
+      {
+        "amount": 12,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "un",
+          "en": "flour"
+        },
+        "shoppingLabel": {
+          "tr": "un",
+          "en": "flour"
+        }
+      },
+      {
+        "amount": 4,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        },
+        "shoppingLabel": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yumurta",
+          "en": "egg"
+        },
+        "shoppingLabel": {
+          "tr": "yumurta",
+          "en": "egg"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "kabartma tozu",
+          "en": "baking powder"
+        },
+        "shoppingLabel": {
+          "tr": "kabartma tozu",
+          "en": "baking powder"
+        }
+      },
+      {
+        "amount": 4,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "tuzsuz lor peyniri",
+          "en": "unsalted curd cheese"
+        },
+        "shoppingLabel": {
+          "tr": "tuzsuz lor peyniri",
+          "en": "unsalted curd cheese"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "dereotu",
+          "en": "dill"
+        },
+        "shoppingLabel": {
+          "tr": "dereotu",
+          "en": "dill"
+        }
+      }
+    ],
+    "preparationTime": 35,
+    "calories": 200,
+    "suitableAgeInMonths": 21,
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
+      },
+      {
+        "tr": "yumurta",
+        "en": "egg"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Un, yoğurt, yumurta, zeytinyağı ve kabartma tozunu yumuşak bir hamur olana kadar yoğurun.",
+        "en": "Knead the flour, yogurt, egg, olive oil and baking powder into a soft dough."
+      },
+      {
+        "tr": "Loru kıyılmış dereotuyla karıştırın.",
+        "en": "Mix the curd cheese with the chopped dill."
+      },
+      {
+        "tr": "Hamurdan küçük parçalar alıp açın, içlerine lorlu harcı koyup kapatın ve hafifçe yassıltın.",
+        "en": "Flatten small pieces of dough, fill with the cheese mixture, close and press slightly flat."
+      },
+      {
+        "tr": "180 derecede 20 dakika, içi tamamen pişene kadar fırınlayın.",
+        "en": "Bake at 180°C for 20 minutes until cooked through."
+      },
+      {
+        "tr": "Ilıyınca küçük parçalara bölerek yanında suyla verin.",
+        "en": "Break into small pieces when warm and offer with water."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 4 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 4 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/kahvalti%2Fkahvalti_024_1798071920118_1200x675.webp?alt=media&token=d69e9792-94d7-4cd0-9edc-6f9135f9d71b"
+  },
+  {
+    "id": "kahvalti_025",
+    "title": {
+      "tr": "Tahinli Muzlu Tost Dilimleri",
+      "en": "Tahini Banana Toast Fingers"
+    },
+    "description": {
+      "tr": "Tatlılığı yalnızca muzdan gelen çabuk bir kahvaltı.",
+      "en": "A quick breakfast sweetened only with banana."
+    },
+    "category": 8,
+    "ingredients": [
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "dilim",
+          "en": "slice"
+        },
+        "baseName": {
+          "tr": "tam buğday ekmeği",
+          "en": "whole wheat bread"
+        },
+        "shoppingLabel": {
+          "tr": "tam buğday ekmeği",
+          "en": "whole wheat bread"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "olgun muz",
+          "en": "ripe banana"
+        },
+        "shoppingLabel": {
+          "tr": "olgun muz",
+          "en": "ripe banana"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "tahin",
+          "en": "tahini"
+        },
+        "shoppingLabel": {
+          "tr": "tahin",
+          "en": "tahini"
+        }
+      }
+    ],
+    "preparationTime": 8,
+    "calories": 150,
+    "suitableAgeInMonths": 22,
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "susam",
+        "en": "sesame"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Muzu çatalla ezip tahinle karıştırın.",
+        "en": "Mash the banana with a fork and mix with the tahini."
+      },
+      {
+        "tr": "Ekmeği hafifçe ısıtın; kıtırlaştırmayın.",
+        "en": "Warm the bread lightly without making it crisp."
+      },
+      {
+        "tr": "Karışımı ince bir tabaka halinde sürün.",
+        "en": "Spread the mixture in a thin layer."
+      },
+      {
+        "tr": "Kabuklarını alıp parmak dilimler halinde kesin.",
+        "en": "Remove the crusts and cut into fingers."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/kahvalti%2Fkahvalti_025_1798071924332_1200x675.webp?alt=media&token=1c5257dc-a9cb-4235-8dc6-5fb437fed348"
+  },
+  {
+    "id": "kahvalti_026",
+    "title": {
+      "tr": "Elmalı Cevizli Fırın Yulaf",
+      "en": "Baked Apple Walnut Oatmeal"
+    },
+    "description": {
+      "tr": "Kaşıkla da elle de yenebilen, dilimlenen sıcak yulaf.",
+      "en": "Warm sliceable oats to eat with a spoon or by hand."
+    },
+    "category": 8,
+    "ingredients": [
+      {
+        "amount": 10,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "yulaf ezmesi",
+          "en": "rolled oats"
+        },
+        "shoppingLabel": {
+          "tr": "yulaf ezmesi",
+          "en": "rolled oats"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "elma",
+          "en": "apple"
+        },
+        "shoppingLabel": {
+          "tr": "elma",
+          "en": "apple"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yumurta",
+          "en": "egg"
+        },
+        "shoppingLabel": {
+          "tr": "yumurta",
+          "en": "egg"
+        }
+      },
+      {
+        "amount": 150,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "pastörize süt",
+          "en": "pasteurized milk"
+        },
+        "shoppingLabel": {
+          "tr": "pastörize süt",
+          "en": "pasteurized milk"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "toz ceviz",
+          "en": "finely ground walnuts"
+        },
+        "shoppingLabel": {
+          "tr": "toz ceviz",
+          "en": "finely ground walnuts"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "tarçın",
+          "en": "cinnamon"
+        },
+        "shoppingLabel": {
+          "tr": "tarçın",
+          "en": "cinnamon"
+        }
+      }
+    ],
+    "preparationTime": 35,
+    "calories": 195,
+    "suitableAgeInMonths": 22,
+    "allergicIngredients": [
+      {
+        "tr": "yulaf",
+        "en": "oats"
+      },
+      {
+        "tr": "yumurta",
+        "en": "egg"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
+      },
+      {
+        "tr": "ceviz",
+        "en": "walnut"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Elmayı soyup rendeleyin.",
+        "en": "Peel and grate the apple."
+      },
+      {
+        "tr": "Yulaf, süt, yumurta, tarçın ve toz cevizi elmayla karıştırıp 10 dakika bekletin.",
+        "en": "Mix the oats, milk, egg, cinnamon and ground walnuts with the apple and rest for 10 minutes."
+      },
+      {
+        "tr": "Küçük bir fırın kabına yayıp 180 derecede 25 dakika, ortası tamamen pişene kadar pişirin.",
+        "en": "Spread in a small baking dish and bake at 180°C for 25 minutes until fully set in the centre."
+      },
+      {
+        "tr": "Ilıtıp yumuşak kareler halinde kesin.",
+        "en": "Cool until warm and cut into soft squares."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 3 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 3 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/kahvalti%2Fkahvalti_026_1798071928799_1200x675.webp?alt=media&token=5647991d-73cb-4035-84cd-c0d183aa8b6c"
+  },
+  {
+    "id": "kahvalti_027",
+    "title": {
+      "tr": "Yoğurtlu Bebek Çılbırı",
+      "en": "Toddler Çılbır with Yogurt"
+    },
+    "description": {
+      "tr": "Yumurtası tam pişmiş, ılık yoğurtlu sade bir çılbır.",
+      "en": "A simple çılbır with fully cooked egg and room-temperature yogurt."
+    },
+    "category": 8,
+    "ingredients": [
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yumurta",
+          "en": "egg"
+        },
+        "shoppingLabel": {
+          "tr": "yumurta",
+          "en": "egg"
+        }
+      },
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        },
+        "shoppingLabel": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "tereyağı",
+          "en": "butter"
+        },
+        "shoppingLabel": {
+          "tr": "tereyağı",
+          "en": "butter"
+        }
+      },
+      {
+        "amount": 0.25,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "kuru nane",
+          "en": "dried mint"
+        },
+        "shoppingLabel": {
+          "tr": "kuru nane",
+          "en": "dried mint"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "dilim",
+          "en": "slice"
+        },
+        "baseName": {
+          "tr": "yumuşak pide ekmeği",
+          "en": "soft pide bread"
+        },
+        "shoppingLabel": {
+          "tr": "yumuşak pide ekmeği",
+          "en": "soft pide bread"
+        }
+      }
+    ],
+    "preparationTime": 12,
+    "calories": 220,
+    "suitableAgeInMonths": 23,
+    "allergicIngredients": [
+      {
+        "tr": "yumurta",
+        "en": "egg"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Yumurtayı kaynayan suya kırıp sarısı da tamamen katılaşana kadar 6-7 dakika pişirin.",
+        "en": "Poach the egg in boiling water for 6-7 minutes until the yolk is completely firm."
+      },
+      {
+        "tr": "Oda sıcaklığındaki yoğurdu tabağa yayın, küçük parçalara böldüğünüz yumurtayı üzerine koyun.",
+        "en": "Spread the room-temperature yogurt on a plate and top with the egg cut into small pieces."
+      },
+      {
+        "tr": "Tereyağını eritip naneyle karıştırın, birkaç damla gezdirin.",
+        "en": "Melt the butter, stir in the mint and drizzle over."
+      },
+      {
+        "tr": "Küçük pide parçalarıyla servis edin.",
+        "en": "Serve with small pieces of pide."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/kahvalti%2Fkahvalti_027_1798071931636_1200x675.webp?alt=media&token=3fb03dc3-4a00-491c-809c-a742bf4d5966"
+  },
+  {
+    "id": "kahvalti_028",
+    "title": {
+      "tr": "Avokadolu Yumurtalı Mini Dürüm",
+      "en": "Mini Avocado Egg Wrap"
+    },
+    "description": {
+      "tr": "Haşlanmış yumurtayı sevmeyenler için yumuşak bir dürüm.",
+      "en": "A soft wrap for toddlers who are unsure about boiled egg."
+    },
+    "category": 8,
+    "ingredients": [
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yumurta",
+          "en": "egg"
+        },
+        "shoppingLabel": {
+          "tr": "yumurta",
+          "en": "egg"
+        }
+      },
+      {
+        "amount": 0.25,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "olgun avokado",
+          "en": "ripe avocado"
+        },
+        "shoppingLabel": {
+          "tr": "olgun avokado",
+          "en": "ripe avocado"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        },
+        "shoppingLabel": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "küçük lavaş",
+          "en": "small lavash"
+        },
+        "shoppingLabel": {
+          "tr": "küçük lavaş",
+          "en": "small lavash"
+        }
+      },
+      {
+        "amount": 0.25,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      }
+    ],
+    "preparationTime": 15,
+    "calories": 200,
+    "suitableAgeInMonths": 24,
+    "allergicIngredients": [
+      {
+        "tr": "yumurta",
+        "en": "egg"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "domates",
+        "en": "tomato"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Yumurtayı 10 dakika haşlayıp soyun ve rendeleyin.",
+        "en": "Boil the egg for 10 minutes, peel and grate it."
+      },
+      {
+        "tr": "Avokadoyu yoğurtla ezip yumurtayla karıştırın.",
+        "en": "Mash the avocado with the yogurt and mix in the egg."
+      },
+      {
+        "tr": "Domatesin kabuğunu ve çekirdeklerini alıp minik doğrayın, harca ekleyin.",
+        "en": "Peel, seed and finely dice the tomato, then add it to the filling."
+      },
+      {
+        "tr": "Lavaşa ince yayıp gevşekçe sarın.",
+        "en": "Spread thinly on the lavash and roll loosely."
+      },
+      {
+        "tr": "Kısa, küçük lokmalar halinde kesin.",
+        "en": "Cut into short, small bites."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/kahvalti%2Fkahvalti_028_1798071935344_1200x675.webp?alt=media&token=6b86d3fd-c025-4a0e-9969-3039f8a0363e"
   }
 ]

@@ -386,6 +386,10 @@
       {
         "tr": "yumurta",
         "en": "egg"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [

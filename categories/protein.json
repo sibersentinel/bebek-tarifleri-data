@@ -1212,5 +1212,880 @@
       }
     ],
     "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/protein%2Fprotein_016_1785226625401_1200x675.webp?alt=media&token=bba54552-978d-42fe-b746-9ad2b72bcf62"
+  },
+  {
+    "id": "protein_006",
+    "title": {
+      "tr": "Fırında Levrekli Patates Köftesi",
+      "en": "Baked Sea Bass Potato Cakes"
+    },
+    "description": {
+      "tr": "Balığa yeni alışanlar için dışı kuru, içi yumuşak köfte.",
+      "en": "Soft fish cakes for toddlers getting used to fish."
+    },
+    "category": 5,
+    "ingredients": [
+      {
+        "amount": 100,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "kılçıksız levrek fileto",
+          "en": "boneless sea bass fillet"
+        },
+        "shoppingLabel": {
+          "tr": "kılçıksız levrek fileto",
+          "en": "boneless sea bass fillet"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "patates",
+          "en": "potato"
+        },
+        "shoppingLabel": {
+          "tr": "patates",
+          "en": "potato"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yumurta",
+          "en": "egg"
+        },
+        "shoppingLabel": {
+          "tr": "yumurta",
+          "en": "egg"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "tam buğday ekmek içi",
+          "en": "soft whole wheat breadcrumbs"
+        },
+        "shoppingLabel": {
+          "tr": "tam buğday ekmek içi",
+          "en": "soft whole wheat breadcrumbs"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "dereotu",
+          "en": "dill"
+        },
+        "shoppingLabel": {
+          "tr": "dereotu",
+          "en": "dill"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      }
+    ],
+    "preparationTime": 35,
+    "calories": 205,
+    "suitableAgeInMonths": 19,
+    "allergicIngredients": [
+      {
+        "tr": "balık",
+        "en": "fish"
+      },
+      {
+        "tr": "yumurta",
+        "en": "egg"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Levrek ve patatesi ayrı ayrı buharda tamamen pişirin.",
+        "en": "Steam the sea bass and potato separately until fully cooked."
+      },
+      {
+        "tr": "Balığı elinizle kontrol ederek didikleyin, patatesi ezin.",
+        "en": "Flake the fish by hand, checking for bones, and mash the potato."
+      },
+      {
+        "tr": "Yumurta, ekmek içi ve kıyılmış dereotuyla karıştırıp yassı köfteler yapın.",
+        "en": "Mix with the egg, breadcrumbs and chopped dill and shape into flat cakes."
+      },
+      {
+        "tr": "Zeytinyağı sürüp 190 derecede 18 dakika, bir kez çevirerek pişirin.",
+        "en": "Brush with the olive oil and bake at 190°C for 18 minutes, turning once."
+      },
+      {
+        "tr": "Küçük parçalara bölüp ılık verin.",
+        "en": "Break into small pieces and serve warm."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 2 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 2 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/protein%2Fprotein_006_1798071962094_1200x675.webp?alt=media&token=11698ffa-e245-4d09-97df-3522ebb0b628"
+  },
+  {
+    "id": "protein_010",
+    "title": {
+      "tr": "Domatesli Levrek Buğulama",
+      "en": "Steamed Sea Bass with Tomato"
+    },
+    "description": {
+      "tr": "Kendi suyunda pişen, çatalla dağılan yumuşak balık.",
+      "en": "Tender fish cooked in its own juices until it flakes."
+    },
+    "category": 5,
+    "ingredients": [
+      {
+        "amount": 120,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "kılçıksız levrek fileto",
+          "en": "boneless sea bass fillet"
+        },
+        "shoppingLabel": {
+          "tr": "kılçıksız levrek fileto",
+          "en": "boneless sea bass fillet"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "patates",
+          "en": "potato"
+        },
+        "shoppingLabel": {
+          "tr": "patates",
+          "en": "potato"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "limon suyu",
+          "en": "lemon juice"
+        },
+        "shoppingLabel": {
+          "tr": "limon suyu",
+          "en": "lemon juice"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "maydanoz",
+          "en": "parsley"
+        },
+        "shoppingLabel": {
+          "tr": "maydanoz",
+          "en": "parsley"
+        }
+      },
+      {
+        "amount": 80,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 25,
+    "calories": 180,
+    "suitableAgeInMonths": 20,
+    "allergicIngredients": [
+      {
+        "tr": "balık",
+        "en": "fish"
+      },
+      {
+        "tr": "domates",
+        "en": "tomato"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Patatesi çok ince dilimleyip tencerenin tabanına dizin.",
+        "en": "Slice the potato very thinly and lay it in the base of a pot."
+      },
+      {
+        "tr": "Üzerine kabuğu soyulup doğranmış domatesi, zeytinyağını ve suyu ekleyip 12 dakika pişirin.",
+        "en": "Add the peeled, chopped tomato, olive oil and water and cook for 12 minutes."
+      },
+      {
+        "tr": "Levreği ve limon suyunu ekleyin, kapağı kapalı 10 dakika daha pişirin.",
+        "en": "Add the sea bass and lemon juice, cover and cook for 10 minutes more."
+      },
+      {
+        "tr": "Balığı kılçık için kontrol ederek ayırın, maydanozla servis edin.",
+        "en": "Flake the fish, checking for bones, and serve with the parsley."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 2 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 2 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/protein%2Fprotein_010_1798071965765_1200x675.webp?alt=media&token=44273369-fc8f-41a0-8398-114ee9bbaa77"
+  },
+  {
+    "id": "protein_017",
+    "title": {
+      "tr": "Somonlu Bezelyeli Makarna",
+      "en": "Salmon and Pea Pasta"
+    },
+    "description": {
+      "tr": "Yoğurtlu, dereotlu hafif bir sosla.",
+      "en": "In a light yogurt and dill sauce."
+    },
+    "category": 5,
+    "ingredients": [
+      {
+        "amount": 60,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "küçük makarna",
+          "en": "small pasta"
+        },
+        "shoppingLabel": {
+          "tr": "küçük makarna",
+          "en": "small pasta"
+        }
+      },
+      {
+        "amount": 80,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "kılçıksız somon fileto",
+          "en": "boneless salmon fillet"
+        },
+        "shoppingLabel": {
+          "tr": "kılçıksız somon fileto",
+          "en": "boneless salmon fillet"
+        }
+      },
+      {
+        "amount": 4,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "bezelye",
+          "en": "peas"
+        },
+        "shoppingLabel": {
+          "tr": "bezelye",
+          "en": "peas"
+        }
+      },
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        },
+        "shoppingLabel": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "dereotu",
+          "en": "dill"
+        },
+        "shoppingLabel": {
+          "tr": "dereotu",
+          "en": "dill"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      }
+    ],
+    "preparationTime": 25,
+    "calories": 240,
+    "suitableAgeInMonths": 21,
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "balık",
+        "en": "fish"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Makarnayı yumuşayana kadar haşlayın, son 6 dakikada bezelyeyi ekleyin.",
+        "en": "Boil the pasta until soft, adding the peas for the last 6 minutes."
+      },
+      {
+        "tr": "Somonu buharda 10 dakika pişirin, kılçık için kontrol ederek didikleyin.",
+        "en": "Steam the salmon for 10 minutes and flake it, checking for bones."
+      },
+      {
+        "tr": "Yoğurdu zeytinyağı ve kıyılmış dereotuyla karıştırın.",
+        "en": "Mix the yogurt with the olive oil and chopped dill."
+      },
+      {
+        "tr": "Hepsini birleştirin, bezelyeleri hafifçe ezip ılık verin.",
+        "en": "Combine everything, lightly crush the peas and serve warm."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 2 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 2 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/protein%2Fprotein_017_1798071969253_1200x675.webp?alt=media&token=50c3d1e0-3b58-46e1-9f3b-774170c12037"
+  },
+  {
+    "id": "protein_018",
+    "title": {
+      "tr": "Yoğurtlu Fırın Tavuk Lokmaları",
+      "en": "Yogurt-Marinated Baked Chicken Bites"
+    },
+    "description": {
+      "tr": "Yoğurtla yumuşayan, tavuk şiş tadında lokmalar.",
+      "en": "Tender bites with the flavour of chicken shish."
+    },
+    "category": 5,
+    "ingredients": [
+      {
+        "amount": 130,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "kemiksiz tavuk but",
+          "en": "boneless chicken thigh"
+        },
+        "shoppingLabel": {
+          "tr": "kemiksiz tavuk but",
+          "en": "boneless chicken thigh"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        },
+        "shoppingLabel": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "limon suyu",
+          "en": "lemon juice"
+        },
+        "shoppingLabel": {
+          "tr": "limon suyu",
+          "en": "lemon juice"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "patates",
+          "en": "potato"
+        },
+        "shoppingLabel": {
+          "tr": "patates",
+          "en": "potato"
+        }
+      }
+    ],
+    "preparationTime": 30,
+    "calories": 215,
+    "suitableAgeInMonths": 22,
+    "allergicIngredients": [
+      {
+        "tr": "süt",
+        "en": "milk"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Tavuğu 1 cm küpler halinde doğrayıp yoğurt, limon suyu ve zeytinyağının yarısıyla buzdolabında 1 saat bekletin.",
+        "en": "Cut the chicken into 1 cm cubes and marinate in the fridge for 1 hour with the yogurt, lemon juice and half the olive oil."
+      },
+      {
+        "tr": "Patatesi küçük küpler halinde 6 dakika haşlayın, kalan zeytinyağıyla karıştırın.",
+        "en": "Boil the potato in small cubes for 6 minutes and toss with the remaining olive oil."
+      },
+      {
+        "tr": "İkisini fırın tepsisine yayıp 200 derecede 18-20 dakika, tavuğun içi tamamen pişene kadar pişirin.",
+        "en": "Spread both on a tray and bake at 200°C for 18-20 minutes until the chicken is cooked through."
+      },
+      {
+        "tr": "Lokmaları lif yönüne dik, küçük parçalara kesip verin.",
+        "en": "Cut the bites small, across the grain, before serving."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 2 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 2 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/protein%2Fprotein_018_1798071971539_1200x675.webp?alt=media&token=08346313-6d4e-4820-9742-fea8a14717ed"
+  },
+  {
+    "id": "protein_019",
+    "title": {
+      "tr": "Bulgurlu Mercimek Köftesi",
+      "en": "Lentil and Bulgur Köfte"
+    },
+    "description": {
+      "tr": "Elle yenen, yumuşak ve etsiz protein kaynağı.",
+      "en": "A soft, meat-free finger food with plant protein."
+    },
+    "category": 5,
+    "ingredients": [
+      {
+        "amount": 8,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "kırmızı mercimek",
+          "en": "red lentils"
+        },
+        "shoppingLabel": {
+          "tr": "kırmızı mercimek",
+          "en": "red lentils"
+        }
+      },
+      {
+        "amount": 5,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "ince bulgur",
+          "en": "fine bulgur"
+        },
+        "shoppingLabel": {
+          "tr": "ince bulgur",
+          "en": "fine bulgur"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        },
+        "shoppingLabel": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "maydanoz",
+          "en": "parsley"
+        },
+        "shoppingLabel": {
+          "tr": "maydanoz",
+          "en": "parsley"
+        }
+      },
+      {
+        "amount": 350,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 35,
+    "calories": 210,
+    "suitableAgeInMonths": 23,
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "domates",
+        "en": "tomato"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Mercimeği suda 15 dakika, dağılana kadar haşlayın.",
+        "en": "Boil the lentils in the water for 15 minutes until they fall apart."
+      },
+      {
+        "tr": "Ocaktan alıp bulguru ekleyin, kapağı kapalı 20 dakika şişmeye bırakın.",
+        "en": "Remove from the heat, stir in the bulgur, cover and leave to swell for 20 minutes."
+      },
+      {
+        "tr": "İnce doğranmış soğanı zeytinyağında iyice yumuşatın, rendelenmiş domatesi ekleyip suyunu çektirin.",
+        "en": "Cook the finely chopped onion in the olive oil until very soft, add the grated tomato and reduce."
+      },
+      {
+        "tr": "Harcı kıyılmış maydanozla yoğurup küçük, yassı köfteler yapın.",
+        "en": "Knead everything with the chopped parsley and shape into small flat köfte."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 4 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 4 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/protein%2Fprotein_019_1798071973985_1200x675.webp?alt=media&token=320c13af-4e2b-46b4-aa6b-f5a0816b0150"
+  },
+  {
+    "id": "protein_020",
+    "title": {
+      "tr": "Kıymalı Yumurtalı Ispanak",
+      "en": "Spinach with Ground Beef and Egg"
+    },
+    "description": {
+      "tr": "Tek tavada et, yeşillik ve yumurta.",
+      "en": "Meat, greens and egg in one pan."
+    },
+    "category": 5,
+    "ingredients": [
+      {
+        "amount": 150,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "ıspanak",
+          "en": "spinach"
+        },
+        "shoppingLabel": {
+          "tr": "ıspanak",
+          "en": "spinach"
+        }
+      },
+      {
+        "amount": 60,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "az yağlı dana kıyma",
+          "en": "lean ground beef"
+        },
+        "shoppingLabel": {
+          "tr": "az yağlı dana kıyma",
+          "en": "lean ground beef"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yumurta",
+          "en": "egg"
+        },
+        "shoppingLabel": {
+          "tr": "yumurta",
+          "en": "egg"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        },
+        "shoppingLabel": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        },
+        "shoppingLabel": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        }
+      }
+    ],
+    "preparationTime": 20,
+    "calories": 185,
+    "suitableAgeInMonths": 24,
+    "allergicIngredients": [
+      {
+        "tr": "yumurta",
+        "en": "egg"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "İnce doğranmış soğanı zeytinyağında yumuşatın, kıymayı ekleyip tamamen pişirin.",
+        "en": "Soften the finely chopped onion in the olive oil, add the beef and cook through."
+      },
+      {
+        "tr": "Yıkanıp ince kıyılmış ıspanağı ekleyin, suyunu çekene kadar pişirin.",
+        "en": "Add the washed, finely chopped spinach and cook until dry."
+      },
+      {
+        "tr": "Çırpılmış yumurtayı gezdirip karıştırarak tamamen katılaştırın.",
+        "en": "Pour in the beaten egg and stir until completely set."
+      },
+      {
+        "tr": "Ilıtıp yoğurtla servis edin.",
+        "en": "Cool until warm and serve with the yogurt."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 2 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 2 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/protein%2Fprotein_020_1798071976921_1200x675.webp?alt=media&token=a91cad06-3218-4a0e-809b-0e6cfc9d579c"
   }
 ]

@@ -465,6 +465,10 @@
       {
         "tr": "çilek",
         "en": "strawberry"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
       }
     ],
     "instructions": [
@@ -1435,5 +1439,1032 @@
       }
     ],
     "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/atistirmalik%2Fatistirmalik_020_1785312863750_1200x675.webp?alt=media&token=e5695cbb-ed8c-434a-8fef-758b196a6514"
+  },
+  {
+    "id": "atistirmalik_021",
+    "title": {
+      "tr": "Elmalı Tarçınlı Yulaf Kurabiyesi",
+      "en": "Soft Apple Cinnamon Oat Cookies"
+    },
+    "description": {
+      "tr": "Şekersiz, çiğnemesi kolay, dışı kuru içi yumuşak kurabiyeler.",
+      "en": "Sugar-free cookies that stay soft and easy to chew."
+    },
+    "category": 9,
+    "ingredients": [
+      {
+        "amount": 10,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "yulaf unu",
+          "en": "oat flour"
+        },
+        "shoppingLabel": {
+          "tr": "yulaf unu",
+          "en": "oat flour"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "elma",
+          "en": "apple"
+        },
+        "shoppingLabel": {
+          "tr": "elma",
+          "en": "apple"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yumurta",
+          "en": "egg"
+        },
+        "shoppingLabel": {
+          "tr": "yumurta",
+          "en": "egg"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "tarçın",
+          "en": "cinnamon"
+        },
+        "shoppingLabel": {
+          "tr": "tarçın",
+          "en": "cinnamon"
+        }
+      }
+    ],
+    "preparationTime": 30,
+    "calories": 140,
+    "suitableAgeInMonths": 18,
+    "allergicIngredients": [
+      {
+        "tr": "yulaf",
+        "en": "oats"
+      },
+      {
+        "tr": "yumurta",
+        "en": "egg"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Elmayı soyup ince rendeleyin.",
+        "en": "Peel and finely grate the apple."
+      },
+      {
+        "tr": "Yulaf unu, yumurta, zeytinyağı ve tarçınla karıştırıp 10 dakika bekletin.",
+        "en": "Mix with the oat flour, egg, olive oil and cinnamon and rest for 10 minutes."
+      },
+      {
+        "tr": "Yağlı kağıda kaşıkla bırakıp yassıltın.",
+        "en": "Spoon onto baking paper and flatten."
+      },
+      {
+        "tr": "180 derecede 15 dakika, içi pişip yumuşak kalacak şekilde fırınlayın.",
+        "en": "Bake at 180°C for 15 minutes until cooked through but still soft."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 4 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 4 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/atistirmalik%2Fatistirmalik_021_1798071846510_1200x675.webp?alt=media&token=958d17ef-d13c-4b63-99df-b02499dc1277"
+  },
+  {
+    "id": "atistirmalik_022",
+    "title": {
+      "tr": "Havuçlu Humus ve Yumuşak Pide",
+      "en": "Carrot Hummus with Soft Pide"
+    },
+    "description": {
+      "tr": "Bandırarak yemeyi sevenler için tatlımsı, ipeksi humus.",
+      "en": "Silky, slightly sweet hummus for toddlers who love dipping."
+    },
+    "category": 9,
+    "ingredients": [
+      {
+        "amount": 8,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "haşlanmış nohut",
+          "en": "cooked chickpeas"
+        },
+        "shoppingLabel": {
+          "tr": "haşlanmış nohut",
+          "en": "cooked chickpeas"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "havuç",
+          "en": "carrot"
+        },
+        "shoppingLabel": {
+          "tr": "havuç",
+          "en": "carrot"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "tahin",
+          "en": "tahini"
+        },
+        "shoppingLabel": {
+          "tr": "tahin",
+          "en": "tahini"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "limon suyu",
+          "en": "lemon juice"
+        },
+        "shoppingLabel": {
+          "tr": "limon suyu",
+          "en": "lemon juice"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "dilim",
+          "en": "slice"
+        },
+        "baseName": {
+          "tr": "yumuşak pide ekmeği",
+          "en": "soft pide bread"
+        },
+        "shoppingLabel": {
+          "tr": "yumuşak pide ekmeği",
+          "en": "soft pide bread"
+        }
+      }
+    ],
+    "preparationTime": 20,
+    "calories": 225,
+    "suitableAgeInMonths": 19,
+    "allergicIngredients": [
+      {
+        "tr": "susam",
+        "en": "sesame"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Havucu soyup çok yumuşayana kadar haşlayın.",
+        "en": "Peel the carrot and boil until very soft."
+      },
+      {
+        "tr": "Nohutların kabuklarını ayıklayın.",
+        "en": "Remove the skins from the chickpeas."
+      },
+      {
+        "tr": "Havuç, nohut, tahin, limon suyu ve zeytinyağını pürüzsüz olana kadar çekin; gerekirse haşlama suyuyla açın.",
+        "en": "Blend the carrot, chickpeas, tahini, lemon juice and olive oil until smooth, loosening with cooking water if needed."
+      },
+      {
+        "tr": "Yumuşak pideyi ince şeritler kesip yanında verin.",
+        "en": "Serve with the soft pide cut into thin strips."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 3 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 3 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/atistirmalik%2Fatistirmalik_022_1798071855620_1200x675.webp?alt=media&token=cc50050f-2f5b-408b-9422-8726811a08ad"
+  },
+  {
+    "id": "atistirmalik_023",
+    "title": {
+      "tr": "Muzlu Yoğurt Dondurması",
+      "en": "Banana Yogurt Ice Cream"
+    },
+    "description": {
+      "tr": "Üç dakikada çekilen, şekersiz yaz atıştırmalığı.",
+      "en": "A sugar-free summer snack blended in minutes."
+    },
+    "category": 9,
+    "ingredients": [
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "olgun muz",
+          "en": "ripe banana"
+        },
+        "shoppingLabel": {
+          "tr": "olgun muz",
+          "en": "ripe banana"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "süzme yoğurt",
+          "en": "strained yogurt"
+        },
+        "shoppingLabel": {
+          "tr": "süzme yoğurt",
+          "en": "strained yogurt"
+        }
+      }
+    ],
+    "preparationTime": 10,
+    "calories": 85,
+    "suitableAgeInMonths": 20,
+    "allergicIngredients": [
+      {
+        "tr": "süt",
+        "en": "milk"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Muzu dilimleyip en az 3 saat dondurun.",
+        "en": "Slice the banana and freeze for at least 3 hours."
+      },
+      {
+        "tr": "Donmuş muzu süzme yoğurtla pürüzsüz olana kadar robottan geçirin.",
+        "en": "Blend the frozen banana with the strained yogurt until smooth."
+      },
+      {
+        "tr": "Sert parça kalmadığını kontrol edin, 2-3 dakika bekletip yumuşakken kaşıkla verin.",
+        "en": "Check that no hard pieces remain, wait 2-3 minutes and serve soft with a spoon."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/atistirmalik%2Fatistirmalik_023_1798071858789_1200x675.webp?alt=media&token=eb46daeb-565d-4f2f-be74-fbd5eec2988c"
+  },
+  {
+    "id": "atistirmalik_024",
+    "title": {
+      "tr": "Ispanaklı Peynirli Mini Muffin",
+      "en": "Mini Spinach Cheese Muffins"
+    },
+    "description": {
+      "tr": "Sebzeyi avuca sığdıran yumuşak, tuzlu tarz muffin.",
+      "en": "Soft savoury muffins that pack greens into a small bite."
+    },
+    "category": 9,
+    "ingredients": [
+      {
+        "amount": 8,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "un",
+          "en": "flour"
+        },
+        "shoppingLabel": {
+          "tr": "un",
+          "en": "flour"
+        }
+      },
+      {
+        "amount": 60,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "ıspanak",
+          "en": "spinach"
+        },
+        "shoppingLabel": {
+          "tr": "ıspanak",
+          "en": "spinach"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yumurta",
+          "en": "egg"
+        },
+        "shoppingLabel": {
+          "tr": "yumurta",
+          "en": "egg"
+        }
+      },
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        },
+        "shoppingLabel": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        }
+      },
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "tuzsuz lor peyniri",
+          "en": "unsalted curd cheese"
+        },
+        "shoppingLabel": {
+          "tr": "tuzsuz lor peyniri",
+          "en": "unsalted curd cheese"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "kabartma tozu",
+          "en": "baking powder"
+        },
+        "shoppingLabel": {
+          "tr": "kabartma tozu",
+          "en": "baking powder"
+        }
+      }
+    ],
+    "preparationTime": 35,
+    "calories": 135,
+    "suitableAgeInMonths": 21,
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "yumurta",
+        "en": "egg"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Ispanağı yıkayıp çok ince kıyın.",
+        "en": "Wash the spinach and chop it very finely."
+      },
+      {
+        "tr": "Yumurta, yoğurt ve zeytinyağını çırpın; un ve kabartma tozunu ekleyin.",
+        "en": "Whisk the egg, yogurt and olive oil, then add the flour and baking powder."
+      },
+      {
+        "tr": "Ispanak ve loru katıp mini kalıplara paylaştırın.",
+        "en": "Fold in the spinach and curd cheese and divide between mini moulds."
+      },
+      {
+        "tr": "180 derecede 20 dakika, kürdan temiz çıkana kadar pişirin.",
+        "en": "Bake at 180°C for 20 minutes until a skewer comes out clean."
+      },
+      {
+        "tr": "Ilıtın, dörde bölerek verin.",
+        "en": "Cool until warm and serve cut into quarters."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 4 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 4 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/atistirmalik%2Fatistirmalik_024_1798071862996_1200x675.webp?alt=media&token=66820493-deca-4827-aefb-01b745ec6ded"
+  },
+  {
+    "id": "atistirmalik_025",
+    "title": {
+      "tr": "Kayısılı Yumuşak Yulaf Dilimi",
+      "en": "Soft Apricot Oat Slice"
+    },
+    "description": {
+      "tr": "Gün kurusu kayısıyla tatlanan, dağılmayan yumuşak dilimler.",
+      "en": "Soft slices that hold together, sweetened with sun-dried apricots."
+    },
+    "category": 9,
+    "ingredients": [
+      {
+        "amount": 12,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "yulaf ezmesi",
+          "en": "rolled oats"
+        },
+        "shoppingLabel": {
+          "tr": "yulaf ezmesi",
+          "en": "rolled oats"
+        }
+      },
+      {
+        "amount": 8,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "gün kurusu kayısı",
+          "en": "sun-dried apricot"
+        },
+        "shoppingLabel": {
+          "tr": "gün kurusu kayısı",
+          "en": "sun-dried apricot"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "olgun muz",
+          "en": "ripe banana"
+        },
+        "shoppingLabel": {
+          "tr": "olgun muz",
+          "en": "ripe banana"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yumurta",
+          "en": "egg"
+        },
+        "shoppingLabel": {
+          "tr": "yumurta",
+          "en": "egg"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      }
+    ],
+    "preparationTime": 35,
+    "calories": 160,
+    "suitableAgeInMonths": 22,
+    "allergicIngredients": [
+      {
+        "tr": "yulaf",
+        "en": "oats"
+      },
+      {
+        "tr": "yumurta",
+        "en": "egg"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Kayısıları sıcak suda 15 dakika bekletip püre haline getirin.",
+        "en": "Soak the apricots in hot water for 15 minutes and purée them."
+      },
+      {
+        "tr": "Muzu ezin; yumurta, zeytinyağı, yulaf ve kayısı püresiyle karıştırın.",
+        "en": "Mash the banana and mix with the egg, olive oil, oats and apricot purée."
+      },
+      {
+        "tr": "Yağlı kağıt serili küçük bir kaba 1 cm kalınlığında yayın.",
+        "en": "Spread 1 cm thick in a small lined dish."
+      },
+      {
+        "tr": "175 derecede 20-25 dakika pişirin, soğuyunca küçük dikdörtgenler kesin.",
+        "en": "Bake at 175°C for 20-25 minutes and cut into small rectangles when cool."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 5 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 5 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/atistirmalik%2Fatistirmalik_025_1798071867259_1200x675.webp?alt=media&token=37a4b446-6e8a-4a1f-a41a-b82488e02b3c"
+  },
+  {
+    "id": "atistirmalik_026",
+    "title": {
+      "tr": "Haydari Tadında Dipli Sebze Çubukları",
+      "en": "Soft Vegetable Sticks with Haydari-Style Dip"
+    },
+    "description": {
+      "tr": "Yumuşak sebzeleri dereotlu yoğurda bandırarak yeme keyfi.",
+      "en": "Soft vegetables to dip in dill yogurt."
+    },
+    "category": 9,
+    "ingredients": [
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "havuç",
+          "en": "carrot"
+        },
+        "shoppingLabel": {
+          "tr": "havuç",
+          "en": "carrot"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "patates",
+          "en": "potato"
+        },
+        "shoppingLabel": {
+          "tr": "patates",
+          "en": "potato"
+        }
+      },
+      {
+        "amount": 0.25,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "kabak",
+          "en": "zucchini"
+        },
+        "shoppingLabel": {
+          "tr": "kabak",
+          "en": "zucchini"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "süzme yoğurt",
+          "en": "strained yogurt"
+        },
+        "shoppingLabel": {
+          "tr": "süzme yoğurt",
+          "en": "strained yogurt"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "dereotu",
+          "en": "dill"
+        },
+        "shoppingLabel": {
+          "tr": "dereotu",
+          "en": "dill"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      }
+    ],
+    "preparationTime": 20,
+    "calories": 140,
+    "suitableAgeInMonths": 22,
+    "allergicIngredients": [
+      {
+        "tr": "süt",
+        "en": "milk"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Havuç, patates ve kabağı soyup parmak kalınlığında kesin.",
+        "en": "Peel the carrot, potato and zucchini and cut into finger-thick sticks."
+      },
+      {
+        "tr": "Havuç ve patatesi 12, kabağı 5 dakika buharda, iki parmak arasında ezilecek kadar yumuşatın.",
+        "en": "Steam the carrot and potato for 12 minutes and the zucchini for 5, until they squash easily between two fingers."
+      },
+      {
+        "tr": "Süzme yoğurdu ince kıyılmış dereotu ve zeytinyağıyla karıştırın.",
+        "en": "Mix the strained yogurt with the finely chopped dill and olive oil."
+      },
+      {
+        "tr": "Sebzeleri ılık, yoğurdu küçük bir kasede verin.",
+        "en": "Serve the vegetables warm with the yogurt in a small bowl."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/atistirmalik%2Fatistirmalik_026_1798071871445_1200x675.webp?alt=media&token=c5b75317-7f54-47ed-bdbe-45c04a7b6e15"
+  },
+  {
+    "id": "atistirmalik_027",
+    "title": {
+      "tr": "Fırında Peynirli Yufka Ruloları",
+      "en": "Baked Cheese Yufka Rolls"
+    },
+    "description": {
+      "tr": "Yoğurtlu sosla yumuşacık kalan mini börekler.",
+      "en": "Mini böreks kept soft with a yogurt sauce."
+    },
+    "category": 9,
+    "ingredients": [
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yufka",
+          "en": "yufka pastry sheet"
+        },
+        "shoppingLabel": {
+          "tr": "yufka",
+          "en": "yufka pastry sheet"
+        }
+      },
+      {
+        "amount": 4,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "tuzsuz lor peyniri",
+          "en": "unsalted curd cheese"
+        },
+        "shoppingLabel": {
+          "tr": "tuzsuz lor peyniri",
+          "en": "unsalted curd cheese"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "maydanoz",
+          "en": "parsley"
+        },
+        "shoppingLabel": {
+          "tr": "maydanoz",
+          "en": "parsley"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        },
+        "shoppingLabel": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yumurta",
+          "en": "egg"
+        },
+        "shoppingLabel": {
+          "tr": "yumurta",
+          "en": "egg"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      }
+    ],
+    "preparationTime": 30,
+    "calories": 150,
+    "suitableAgeInMonths": 23,
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
+      },
+      {
+        "tr": "yumurta",
+        "en": "egg"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Yoğurt, yumurta ve zeytinyağını çırpın.",
+        "en": "Whisk the yogurt, egg and olive oil."
+      },
+      {
+        "tr": "Loru kıyılmış maydanozla karıştırın.",
+        "en": "Mix the curd cheese with the chopped parsley."
+      },
+      {
+        "tr": "Yufkayı küçük üçgenler kesin, sosu sürüp iç harcı koyarak gevşekçe sarın.",
+        "en": "Cut the yufka into small triangles, brush with the sauce, add filling and roll loosely."
+      },
+      {
+        "tr": "Kalan sosu üstlerine sürüp 180 derecede 20 dakika pişirin.",
+        "en": "Brush with the remaining sauce and bake at 180°C for 20 minutes."
+      },
+      {
+        "tr": "Üzerini nemli bezle 5 dakika örtüp yumuşatın, küçük lokmalar kesin.",
+        "en": "Cover with a damp cloth for 5 minutes to soften, then cut into small bites."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 3 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 3 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/atistirmalik%2Fatistirmalik_027_1798071875654_1200x675.webp?alt=media&token=e8e26b80-755a-42da-ac6d-d4f74b95394c"
+  },
+  {
+    "id": "atistirmalik_028",
+    "title": {
+      "tr": "Hurmalı Tahinli Yumuşak Kurabiye",
+      "en": "Soft Date and Tahini Cookies"
+    },
+    "description": {
+      "tr": "Tatlılığını hurmadan alan, ağızda dağılan kurabiyeler.",
+      "en": "Melt-in-the-mouth cookies sweetened with dates."
+    },
+    "category": 9,
+    "ingredients": [
+      {
+        "amount": 5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yumuşak hurma",
+          "en": "soft date"
+        },
+        "shoppingLabel": {
+          "tr": "yumuşak hurma",
+          "en": "soft date"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "tahin",
+          "en": "tahini"
+        },
+        "shoppingLabel": {
+          "tr": "tahin",
+          "en": "tahini"
+        }
+      },
+      {
+        "amount": 12,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "yulaf unu",
+          "en": "oat flour"
+        },
+        "shoppingLabel": {
+          "tr": "yulaf unu",
+          "en": "oat flour"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yumurta",
+          "en": "egg"
+        },
+        "shoppingLabel": {
+          "tr": "yumurta",
+          "en": "egg"
+        }
+      }
+    ],
+    "preparationTime": 25,
+    "calories": 165,
+    "suitableAgeInMonths": 24,
+    "allergicIngredients": [
+      {
+        "tr": "susam",
+        "en": "sesame"
+      },
+      {
+        "tr": "yulaf",
+        "en": "oats"
+      },
+      {
+        "tr": "yumurta",
+        "en": "egg"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Hurmaların çekirdeklerini ve kabuklarını ayırın, sıcak suda yumuşatıp ezin.",
+        "en": "Pit and peel the dates, soften in hot water and mash."
+      },
+      {
+        "tr": "Tahin ve yumurtayla karıştırıp yulaf ununu ekleyin.",
+        "en": "Mix with the tahini and egg, then add the oat flour."
+      },
+      {
+        "tr": "Küçük, yassı kurabiyeler yapıp yağlı kağıda dizin.",
+        "en": "Shape into small flat cookies and place on baking paper."
+      },
+      {
+        "tr": "170 derecede 12 dakika pişirin; soğurken yumuşak kalmalılar.",
+        "en": "Bake at 170°C for 12 minutes; they should stay soft as they cool."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 5 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 5 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/atistirmalik%2Fatistirmalik_028_1798071879894_1200x675.webp?alt=media&token=0bb45365-bf03-47e6-b370-a06bc69a2cf1"
   }
 ]

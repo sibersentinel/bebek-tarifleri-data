@@ -1622,5 +1622,1019 @@
       }
     ],
     "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/corbalar%2Fcorbalar_010_1785312234729_1200x675.webp?alt=media&token=dd24176e-58c9-471f-8af9-e4814a077900"
+  },
+  {
+    "id": "corbalar_011",
+    "title": {
+      "tr": "Acısız Ezogelin Çorbası",
+      "en": "Mild Ezogelin Soup"
+    },
+    "description": {
+      "tr": "Mercimek, bulgur ve pirinçli, naneli doyurucu bir çorba.",
+      "en": "A filling soup of lentils, bulgur and rice with mint."
+    },
+    "category": 7,
+    "ingredients": [
+      {
+        "amount": 5,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "kırmızı mercimek",
+          "en": "red lentils"
+        },
+        "shoppingLabel": {
+          "tr": "kırmızı mercimek",
+          "en": "red lentils"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "ince bulgur",
+          "en": "fine bulgur"
+        },
+        "shoppingLabel": {
+          "tr": "ince bulgur",
+          "en": "fine bulgur"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pirinç",
+          "en": "rice"
+        },
+        "shoppingLabel": {
+          "tr": "pirinç",
+          "en": "rice"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        },
+        "shoppingLabel": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "kuru nane",
+          "en": "dried mint"
+        },
+        "shoppingLabel": {
+          "tr": "kuru nane",
+          "en": "dried mint"
+        }
+      },
+      {
+        "amount": 700,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 35,
+    "calories": 155,
+    "suitableAgeInMonths": 19,
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "domates",
+        "en": "tomato"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Rendelenmiş soğanı zeytinyağında çevirin, rendelenmiş domatesi ekleyin.",
+        "en": "Cook the grated onion in the olive oil and add the grated tomato."
+      },
+      {
+        "tr": "Yıkanmış mercimek, pirinç, bulgur ve suyu ekleyin.",
+        "en": "Add the rinsed lentils, rice, bulgur and water."
+      },
+      {
+        "tr": "Kısık ateşte 25 dakika, taneler iyice yumuşayana kadar karıştırarak pişirin.",
+        "en": "Simmer for 25 minutes, stirring, until the grains are very soft."
+      },
+      {
+        "tr": "Naneyi ekleyip bir taşım kaynatın, ılık verin.",
+        "en": "Stir in the mint, bring back to a simmer and serve warm."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 3 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 3 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/corbalar%2Fcorbalar_011_1798071884231_1200x675.webp?alt=media&token=dc5604ce-33b6-4279-b017-79913ff7fdbd"
+  },
+  {
+    "id": "corbalar_012",
+    "title": {
+      "tr": "Sütlü Domates Çorbası",
+      "en": "Creamy Tomato Soup with Milk"
+    },
+    "description": {
+      "tr": "Taze domatesle yapılan, üzeri peynirli kadife çorba.",
+      "en": "Velvety soup made with fresh tomatoes and topped with cheese."
+    },
+    "category": 7,
+    "ingredients": [
+      {
+        "amount": 4,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "tereyağı",
+          "en": "butter"
+        },
+        "shoppingLabel": {
+          "tr": "tereyağı",
+          "en": "butter"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "un",
+          "en": "flour"
+        },
+        "shoppingLabel": {
+          "tr": "un",
+          "en": "flour"
+        }
+      },
+      {
+        "amount": 200,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "pastörize süt",
+          "en": "pasteurized milk"
+        },
+        "shoppingLabel": {
+          "tr": "pastörize süt",
+          "en": "pasteurized milk"
+        }
+      },
+      {
+        "amount": 200,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      },
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "rendelenmiş az tuzlu kaşar peyniri",
+          "en": "grated low-salt kashar cheese"
+        },
+        "shoppingLabel": {
+          "tr": "rendelenmiş az tuzlu kaşar peyniri",
+          "en": "grated low-salt kashar cheese"
+        }
+      }
+    ],
+    "preparationTime": 25,
+    "calories": 145,
+    "suitableAgeInMonths": 20,
+    "allergicIngredients": [
+      {
+        "tr": "domates",
+        "en": "tomato"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
+      },
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Domateslerin kabuklarını soyup rendeleyin.",
+        "en": "Peel and grate the tomatoes."
+      },
+      {
+        "tr": "Tereyağında unu kokusu çıkana kadar kavurun, domatesi ekleyip karıştırın.",
+        "en": "Cook the flour in the butter until fragrant, then stir in the tomato."
+      },
+      {
+        "tr": "Suyu ekleyip 10 dakika pişirin, ılık sütü yavaşça katıp 5 dakika daha kaynatın.",
+        "en": "Add the water and cook for 10 minutes, then slowly add the warm milk and simmer for 5 minutes."
+      },
+      {
+        "tr": "Süzgeçten geçirin, kaşarı üzerinde eriterek ılık verin.",
+        "en": "Strain, melt the cheese on top and serve warm."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 3 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 3 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/corbalar%2Fcorbalar_012_1798071888694_1200x675.webp?alt=media&token=5300de9f-29e9-466c-943c-54934e55287c"
+  },
+  {
+    "id": "corbalar_013",
+    "title": {
+      "tr": "Nohutlu Tavuklu Erişte Çorbası",
+      "en": "Chicken, Chickpea and Noodle Soup"
+    },
+    "description": {
+      "tr": "Ev eriştesiyle koyulaşan, tek başına öğün olan çorba.",
+      "en": "A meal-in-a-bowl soup thickened with homemade-style noodles."
+    },
+    "category": 7,
+    "ingredients": [
+      {
+        "amount": 90,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "tavuk göğsü",
+          "en": "chicken breast"
+        },
+        "shoppingLabel": {
+          "tr": "tavuk göğsü",
+          "en": "chicken breast"
+        }
+      },
+      {
+        "amount": 5,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "haşlanmış nohut",
+          "en": "cooked chickpeas"
+        },
+        "shoppingLabel": {
+          "tr": "haşlanmış nohut",
+          "en": "cooked chickpeas"
+        }
+      },
+      {
+        "amount": 40,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "erişte",
+          "en": "Turkish noodles"
+        },
+        "shoppingLabel": {
+          "tr": "erişte",
+          "en": "Turkish noodles"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "havuç",
+          "en": "carrot"
+        },
+        "shoppingLabel": {
+          "tr": "havuç",
+          "en": "carrot"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "tereyağı",
+          "en": "butter"
+        },
+        "shoppingLabel": {
+          "tr": "tereyağı",
+          "en": "butter"
+        }
+      },
+      {
+        "amount": 700,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "limon suyu",
+          "en": "lemon juice"
+        },
+        "shoppingLabel": {
+          "tr": "limon suyu",
+          "en": "lemon juice"
+        }
+      }
+    ],
+    "preparationTime": 40,
+    "calories": 145,
+    "suitableAgeInMonths": 21,
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "yumurta",
+        "en": "egg"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Tavuğu suda 20 dakika haşlayıp çok ince didikleyin, suyunu ayırmayın.",
+        "en": "Boil the chicken in the water for 20 minutes, shred very finely and keep the broth."
+      },
+      {
+        "tr": "Rendelenmiş havucu ve nohudu tavuk suyuna ekleyip 5 dakika pişirin.",
+        "en": "Add the grated carrot and chickpeas to the broth and cook for 5 minutes."
+      },
+      {
+        "tr": "Erişteyi kısa parçalara kırıp ekleyin, iyice yumuşayana kadar pişirin.",
+        "en": "Break the noodles into short pieces, add and cook until very soft."
+      },
+      {
+        "tr": "Tavuğu geri koyun, tereyağı ve limon suyunu ekleyin; nohutları ezerek servis edin.",
+        "en": "Return the chicken, add the butter and lemon juice, and crush the chickpeas before serving."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 3 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 3 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/corbalar%2Fcorbalar_013_1798071892996_1200x675.webp?alt=media&token=0d4f32c0-7321-475c-a944-6aebc19f0bc9"
+  },
+  {
+    "id": "corbalar_014",
+    "title": {
+      "tr": "Terbiyeli Köfte Çorbası",
+      "en": "Little Köfte Soup with Egg and Lemon"
+    },
+    "description": {
+      "tr": "Minik yassı köfteler, limonlu yumurtalı bir suda.",
+      "en": "Tiny flat köfte in a light egg and lemon broth."
+    },
+    "category": 7,
+    "ingredients": [
+      {
+        "amount": 90,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "az yağlı dana kıyma",
+          "en": "lean ground beef"
+        },
+        "shoppingLabel": {
+          "tr": "az yağlı dana kıyma",
+          "en": "lean ground beef"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pirinç",
+          "en": "rice"
+        },
+        "shoppingLabel": {
+          "tr": "pirinç",
+          "en": "rice"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "havuç",
+          "en": "carrot"
+        },
+        "shoppingLabel": {
+          "tr": "havuç",
+          "en": "carrot"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "patates",
+          "en": "potato"
+        },
+        "shoppingLabel": {
+          "tr": "patates",
+          "en": "potato"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yumurta sarısı",
+          "en": "egg yolk"
+        },
+        "shoppingLabel": {
+          "tr": "yumurta sarısı",
+          "en": "egg yolk"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "limon suyu",
+          "en": "lemon juice"
+        },
+        "shoppingLabel": {
+          "tr": "limon suyu",
+          "en": "lemon juice"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 700,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "maydanoz",
+          "en": "parsley"
+        },
+        "shoppingLabel": {
+          "tr": "maydanoz",
+          "en": "parsley"
+        }
+      }
+    ],
+    "preparationTime": 40,
+    "calories": 180,
+    "suitableAgeInMonths": 22,
+    "allergicIngredients": [
+      {
+        "tr": "yumurta",
+        "en": "egg"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Kıymayı yıkanmış pirinçle yoğurup fındıktan küçük, yassı köfteler yapın.",
+        "en": "Knead the beef with the rinsed rice and shape into very small, flattened köfte."
+      },
+      {
+        "tr": "Kaynayan suya köfteleri, küçük doğranmış havuç ve patatesi, zeytinyağını atıp 25 dakika pişirin.",
+        "en": "Add the köfte, finely diced carrot and potato and the olive oil to the boiling water and cook for 25 minutes."
+      },
+      {
+        "tr": "Yumurta sarısını limon suyuyla çırpın, sıcak çorba suyuyla ılıştırıp tencereye yavaşça ekleyin.",
+        "en": "Whisk the egg yolk with the lemon juice, temper with hot broth and pour slowly into the pot."
+      },
+      {
+        "tr": "Karıştırarak 5 dakika daha kaynatın, kıyılmış maydanozu ekleyin.",
+        "en": "Simmer for 5 minutes more while stirring and add the chopped parsley."
+      },
+      {
+        "tr": "Köfteleri bölerek ılık verin.",
+        "en": "Break up the köfte and serve warm."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 3 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 3 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/corbalar%2Fcorbalar_014_1798071897195_1200x675.webp?alt=media&token=d0da77a3-882a-4f77-9218-c3b1afc5417d"
+  },
+  {
+    "id": "corbalar_015",
+    "title": {
+      "tr": "Levrekli Sebze Çorbası",
+      "en": "Sea Bass and Vegetable Soup"
+    },
+    "description": {
+      "tr": "Hafif limonlu, taneli bir sahil çorbası.",
+      "en": "A chunky coastal soup with a touch of lemon."
+    },
+    "category": 7,
+    "ingredients": [
+      {
+        "amount": 120,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "kılçıksız levrek fileto",
+          "en": "boneless sea bass fillet"
+        },
+        "shoppingLabel": {
+          "tr": "kılçıksız levrek fileto",
+          "en": "boneless sea bass fillet"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "patates",
+          "en": "potato"
+        },
+        "shoppingLabel": {
+          "tr": "patates",
+          "en": "potato"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "havuç",
+          "en": "carrot"
+        },
+        "shoppingLabel": {
+          "tr": "havuç",
+          "en": "carrot"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "pırasa",
+          "en": "leek"
+        },
+        "shoppingLabel": {
+          "tr": "pırasa",
+          "en": "leek"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "limon suyu",
+          "en": "lemon juice"
+        },
+        "shoppingLabel": {
+          "tr": "limon suyu",
+          "en": "lemon juice"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "dereotu",
+          "en": "dill"
+        },
+        "shoppingLabel": {
+          "tr": "dereotu",
+          "en": "dill"
+        }
+      },
+      {
+        "amount": 600,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 30,
+    "calories": 135,
+    "suitableAgeInMonths": 23,
+    "allergicIngredients": [
+      {
+        "tr": "balık",
+        "en": "fish"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Pırasa, havuç ve patatesi küçük doğrayıp zeytinyağında 5 dakika çevirin.",
+        "en": "Dice the leek, carrot and potato small and cook in the olive oil for 5 minutes."
+      },
+      {
+        "tr": "Suyu ekleyip sebzeler yumuşayana kadar 15 dakika pişirin.",
+        "en": "Add the water and cook for 15 minutes until soft."
+      },
+      {
+        "tr": "Levreği ekleyip 8 dakika, kolayca pul pul ayrılana kadar pişirin.",
+        "en": "Add the sea bass and cook for 8 minutes until it flakes easily."
+      },
+      {
+        "tr": "Balığı elinizle kontrol ederek küçük parçalara ayırın, limon suyu ve dereotuyla servis edin.",
+        "en": "Flake the fish by hand, checking for bones, and finish with the lemon juice and dill."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 3 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 3 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/corbalar%2Fcorbalar_015_1798071901393_1200x675.webp?alt=media&token=901a9055-b48f-43d0-bccc-9ec176d05533"
+  },
+  {
+    "id": "corbalar_016",
+    "title": {
+      "tr": "Buğdaylı Nohutlu Yoğurt Çorbası",
+      "en": "Yogurt Soup with Wheat and Chickpeas"
+    },
+    "description": {
+      "tr": "Lebeniyeden esinlenen, naneli ve kaşık dolduran çorba.",
+      "en": "A spoon-filling minty soup inspired by lebeniye."
+    },
+    "category": 7,
+    "ingredients": [
+      {
+        "amount": 6,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "haşlanmış aşurelik buğday",
+          "en": "cooked hulled wheat"
+        },
+        "shoppingLabel": {
+          "tr": "haşlanmış aşurelik buğday",
+          "en": "cooked hulled wheat"
+        }
+      },
+      {
+        "amount": 4,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "haşlanmış nohut",
+          "en": "cooked chickpeas"
+        },
+        "shoppingLabel": {
+          "tr": "haşlanmış nohut",
+          "en": "cooked chickpeas"
+        }
+      },
+      {
+        "amount": 8,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        },
+        "shoppingLabel": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "yumurta",
+          "en": "egg"
+        },
+        "shoppingLabel": {
+          "tr": "yumurta",
+          "en": "egg"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "un",
+          "en": "flour"
+        },
+        "shoppingLabel": {
+          "tr": "un",
+          "en": "flour"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "tereyağı",
+          "en": "butter"
+        },
+        "shoppingLabel": {
+          "tr": "tereyağı",
+          "en": "butter"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "kuru nane",
+          "en": "dried mint"
+        },
+        "shoppingLabel": {
+          "tr": "kuru nane",
+          "en": "dried mint"
+        }
+      },
+      {
+        "amount": 400,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 30,
+    "calories": 150,
+    "suitableAgeInMonths": 24,
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
+      },
+      {
+        "tr": "yumurta",
+        "en": "egg"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Buğday ve nohudu suda 10 dakika kaynatın, bir kısmını ezip koyulaştırın.",
+        "en": "Boil the wheat and chickpeas in the water for 10 minutes and crush some to thicken."
+      },
+      {
+        "tr": "Yoğurt, yumurta ve unu çırpın, sıcak suyla ılıştırıp tencereye ekleyin.",
+        "en": "Whisk the yogurt, egg and flour, temper with hot liquid and add to the pot."
+      },
+      {
+        "tr": "Sürekli karıştırarak kaynatın, 5 dakika daha pişirin.",
+        "en": "Bring to a boil, stirring constantly, and cook for 5 minutes more."
+      },
+      {
+        "tr": "Eritilmiş tereyağı ve naneyi gezdirin; kalan nohutları ezerek ılık verin.",
+        "en": "Drizzle with the melted butter and mint, crush any whole chickpeas and serve warm."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 3 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 3 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/corbalar%2Fcorbalar_016_1798071905544_1200x675.webp?alt=media&token=c615d852-0f4e-43dd-b20d-2bdf7b70cdaf"
   }
 ]

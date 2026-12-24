@@ -1425,5 +1425,1271 @@
       }
     ],
     "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/karisik%2Fkarisik_016_1785311791604_1200x675.webp?alt=media&token=f186fb51-4fd3-4690-805e-baaf980daf5d"
+  },
+  {
+    "id": "karisik_017",
+    "title": {
+      "tr": "Kıymalı Taze Fasulye",
+      "en": "Green Beans with Ground Beef"
+    },
+    "description": {
+      "tr": "Tencerede ağır ağır pişen, kaşıkla dağılan ev yemeği.",
+      "en": "A slow-cooked home dish soft enough to break with a spoon."
+    },
+    "category": 6,
+    "ingredients": [
+      {
+        "amount": 120,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "taze fasulye",
+          "en": "green beans"
+        },
+        "shoppingLabel": {
+          "tr": "taze fasulye",
+          "en": "green beans"
+        }
+      },
+      {
+        "amount": 60,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "az yağlı dana kıyma",
+          "en": "lean ground beef"
+        },
+        "shoppingLabel": {
+          "tr": "az yağlı dana kıyma",
+          "en": "lean ground beef"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        },
+        "shoppingLabel": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 150,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 45,
+    "calories": 145,
+    "suitableAgeInMonths": 18,
+    "allergicIngredients": [
+      {
+        "tr": "domates",
+        "en": "tomato"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Fasulyelerin kılçıklarını ayıklayıp 1 cm boyunda doğrayın.",
+        "en": "String the beans and cut into 1 cm pieces."
+      },
+      {
+        "tr": "İnce doğranmış soğanı zeytinyağında yumuşatın, kıymayı ekleyip rengi tamamen dönene kadar pişirin.",
+        "en": "Soften the finely chopped onion in the olive oil, add the beef and cook until no pink remains."
+      },
+      {
+        "tr": "Rendelenmiş domatesi, fasulyeyi ve suyu ekleyin.",
+        "en": "Add the grated tomato, beans and water."
+      },
+      {
+        "tr": "Kapağı kapalı, kısık ateşte 30 dakika, fasulye iyice yumuşayana kadar pişirin.",
+        "en": "Simmer covered over low heat for 30 minutes until the beans are very soft."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 2 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 2 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/karisik%2Fkarisik_017_1798071939048_1200x675.webp?alt=media&token=015873a1-5996-40fc-ba83-9eafe2f24475"
+  },
+  {
+    "id": "karisik_018",
+    "title": {
+      "tr": "Kıymalı Bezelye Yemeği",
+      "en": "Peas with Ground Beef and Potato"
+    },
+    "description": {
+      "tr": "Patatesli, havuçlu, suyu ekmeğe bandırılan klasik bezelye.",
+      "en": "Classic pea stew with potato and carrot."
+    },
+    "category": 6,
+    "ingredients": [
+      {
+        "amount": 100,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "bezelye",
+          "en": "peas"
+        },
+        "shoppingLabel": {
+          "tr": "bezelye",
+          "en": "peas"
+        }
+      },
+      {
+        "amount": 60,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "az yağlı dana kıyma",
+          "en": "lean ground beef"
+        },
+        "shoppingLabel": {
+          "tr": "az yağlı dana kıyma",
+          "en": "lean ground beef"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "patates",
+          "en": "potato"
+        },
+        "shoppingLabel": {
+          "tr": "patates",
+          "en": "potato"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "havuç",
+          "en": "carrot"
+        },
+        "shoppingLabel": {
+          "tr": "havuç",
+          "en": "carrot"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        },
+        "shoppingLabel": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 200,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 35,
+    "calories": 190,
+    "suitableAgeInMonths": 19,
+    "allergicIngredients": [
+      {
+        "tr": "domates",
+        "en": "tomato"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Soğanı ince doğrayıp zeytinyağında yumuşatın, kıymayı ekleyip tamamen pişirin.",
+        "en": "Finely chop the onion, soften in the olive oil, add the beef and cook through."
+      },
+      {
+        "tr": "Küçük küp havuç ve patatesi, rendelenmiş domatesi, bezelyeyi ve suyu ekleyin.",
+        "en": "Add the finely diced carrot and potato, grated tomato, peas and water."
+      },
+      {
+        "tr": "Kısık ateşte 25 dakika, sebzeler ezilecek kadar yumuşayana dek pişirin.",
+        "en": "Simmer for 25 minutes until the vegetables crush easily."
+      },
+      {
+        "tr": "Bezelyeleri kaşığın tersiyle hafifçe ezip servis edin.",
+        "en": "Lightly crush the peas with the back of a spoon before serving."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 2 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 2 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/karisik%2Fkarisik_018_1798071941998_1200x675.webp?alt=media&token=c504be93-9b5b-472c-8c3e-0c070f6bc7fe"
+  },
+  {
+    "id": "karisik_019",
+    "title": {
+      "tr": "Kıymalı Minik Biber Dolması",
+      "en": "Little Stuffed Peppers"
+    },
+    "description": {
+      "tr": "İçi de dışı da yumuşacık, tabakta parçalanarak yenen dolma.",
+      "en": "Tender stuffed peppers, opened up and served in soft pieces."
+    },
+    "category": 6,
+    "ingredients": [
+      {
+        "amount": 4,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "küçük dolmalık biber",
+          "en": "small bell pepper"
+        },
+        "shoppingLabel": {
+          "tr": "küçük dolmalık biber",
+          "en": "small bell pepper"
+        }
+      },
+      {
+        "amount": 70,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "az yağlı dana kıyma",
+          "en": "lean ground beef"
+        },
+        "shoppingLabel": {
+          "tr": "az yağlı dana kıyma",
+          "en": "lean ground beef"
+        }
+      },
+      {
+        "amount": 3,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pirinç",
+          "en": "rice"
+        },
+        "shoppingLabel": {
+          "tr": "pirinç",
+          "en": "rice"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        },
+        "shoppingLabel": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "maydanoz",
+          "en": "parsley"
+        },
+        "shoppingLabel": {
+          "tr": "maydanoz",
+          "en": "parsley"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 200,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 50,
+    "calories": 235,
+    "suitableAgeInMonths": 20,
+    "allergicIngredients": [
+      {
+        "tr": "domates",
+        "en": "tomato"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Pirinci yıkayın; kıyma, rendelenmiş soğan, domatesin yarısı ve kıyılmış maydanozla karıştırın.",
+        "en": "Rinse the rice and mix with the beef, grated onion, half the tomato and the chopped parsley."
+      },
+      {
+        "tr": "Biberlerin içini temizleyip harçla yarıya kadar gevşekçe doldurun.",
+        "en": "Clean the peppers and fill them loosely, only halfway."
+      },
+      {
+        "tr": "Tencereye dizin; kalan rendelenmiş domates, zeytinyağı ve suyu ekleyin.",
+        "en": "Stand in a pot and add the remaining grated tomato, olive oil and water."
+      },
+      {
+        "tr": "Kapağı kapalı, kısık ateşte 40 dakika, et ve pirinç tamamen pişene kadar pişirin.",
+        "en": "Cover and simmer for 40 minutes until the meat and rice are fully cooked."
+      },
+      {
+        "tr": "Biberin kabuğunu soyun, dolmayı küçük parçalara bölüp verin.",
+        "en": "Peel off the pepper skin and serve the dolma in small pieces."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 2 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 2 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/karisik%2Fkarisik_019_1798071945698_1200x675.webp?alt=media&token=0a44f412-fdc6-4953-b70f-bd0f54746408"
+  },
+  {
+    "id": "karisik_020",
+    "title": {
+      "tr": "Mantı Tadında Kıymalı Makarna",
+      "en": "Mantı-Style Pasta with Beef and Yogurt"
+    },
+    "description": {
+      "tr": "Mantının tadı, çok daha az uğraşla.",
+      "en": "All the flavour of mantı with far less work."
+    },
+    "category": 6,
+    "ingredients": [
+      {
+        "amount": 60,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "küçük makarna",
+          "en": "small pasta"
+        },
+        "shoppingLabel": {
+          "tr": "küçük makarna",
+          "en": "small pasta"
+        }
+      },
+      {
+        "amount": 70,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "az yağlı dana kıyma",
+          "en": "lean ground beef"
+        },
+        "shoppingLabel": {
+          "tr": "az yağlı dana kıyma",
+          "en": "lean ground beef"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        },
+        "shoppingLabel": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 5,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        },
+        "shoppingLabel": {
+          "tr": "pastörize yoğurt",
+          "en": "pasteurized yogurt"
+        }
+      },
+      {
+        "amount": 0.25,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "kuru nane",
+          "en": "dried mint"
+        },
+        "shoppingLabel": {
+          "tr": "kuru nane",
+          "en": "dried mint"
+        }
+      }
+    ],
+    "preparationTime": 30,
+    "calories": 270,
+    "suitableAgeInMonths": 21,
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "domates",
+        "en": "tomato"
+      },
+      {
+        "tr": "süt",
+        "en": "milk"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Makarnayı paket süresinden 2-3 dakika fazla, yumuşayana kadar haşlayın.",
+        "en": "Boil the pasta for 2-3 minutes longer than the packet says, until soft."
+      },
+      {
+        "tr": "Rendelenmiş soğanı zeytinyağında çevirin, kıymayı ekleyip tamamen pişirin.",
+        "en": "Cook the grated onion in the olive oil, add the beef and cook through."
+      },
+      {
+        "tr": "Rendelenmiş domatesi ekleyip suyunu çektirin.",
+        "en": "Add the grated tomato and reduce."
+      },
+      {
+        "tr": "Makarnanın üzerine ılık yoğurt ve kıymalı harcı koyun, naneyi serpin.",
+        "en": "Top the pasta with room-temperature yogurt and the beef, then sprinkle with mint."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 2 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 2 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/karisik%2Fkarisik_020_1798071948458_1200x675.webp?alt=media&token=8d46657b-e22e-4d62-b9e3-9e2ad0f76fea"
+  },
+  {
+    "id": "karisik_021",
+    "title": {
+      "tr": "Fırında Bebek İzmir Köftesi",
+      "en": "Baked Toddler İzmir Köfte"
+    },
+    "description": {
+      "tr": "Domates sosunda patatesle pişen yumuşak, yassı köfteler.",
+      "en": "Soft flat köfte baked with potato in tomato sauce."
+    },
+    "category": 6,
+    "ingredients": [
+      {
+        "amount": 100,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "az yağlı dana kıyma",
+          "en": "lean ground beef"
+        },
+        "shoppingLabel": {
+          "tr": "az yağlı dana kıyma",
+          "en": "lean ground beef"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "tam buğday ekmek içi",
+          "en": "soft whole wheat breadcrumbs"
+        },
+        "shoppingLabel": {
+          "tr": "tam buğday ekmek içi",
+          "en": "soft whole wheat breadcrumbs"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        },
+        "shoppingLabel": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "patates",
+          "en": "potato"
+        },
+        "shoppingLabel": {
+          "tr": "patates",
+          "en": "potato"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 100,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 45,
+    "calories": 220,
+    "suitableAgeInMonths": 22,
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "domates",
+        "en": "tomato"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Kıymayı rendelenmiş soğan ve ekmek içiyle yoğurup küçük, yassı köfteler yapın.",
+        "en": "Knead the beef with the grated onion and breadcrumbs and shape into small flat köfte."
+      },
+      {
+        "tr": "Patatesi ince dilimleyip 8 dakika haşlayın.",
+        "en": "Slice the potato thinly and boil for 8 minutes."
+      },
+      {
+        "tr": "Köfte ve patatesi fırın kabına dizin; rendelenmiş domates, zeytinyağı ve suyu üzerine dökün.",
+        "en": "Arrange the köfte and potato in a baking dish and pour over the grated tomato, olive oil and water."
+      },
+      {
+        "tr": "Üzerini kapatıp 190 derecede 30 dakika, köftelerin içi tamamen pişene kadar pişirin.",
+        "en": "Cover and bake at 190°C for 30 minutes until the köfte are cooked through."
+      },
+      {
+        "tr": "Küçük parçalara bölüp sosuyla verin.",
+        "en": "Cut into small pieces and serve with the sauce."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 2 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 2 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/karisik%2Fkarisik_021_1798071950897_1200x675.webp?alt=media&token=00138c5b-b405-465c-9ce1-71ff6bc116e0"
+  },
+  {
+    "id": "karisik_022",
+    "title": {
+      "tr": "Tavuklu Fırın Türlü",
+      "en": "Oven-Baked Türlü with Chicken"
+    },
+    "description": {
+      "tr": "Yaz sebzeleri ve tavuk, kendi suyunda ağır ağır pişiyor.",
+      "en": "Summer vegetables and chicken baked slowly in their own juices."
+    },
+    "category": 6,
+    "ingredients": [
+      {
+        "amount": 120,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "kemiksiz tavuk but",
+          "en": "boneless chicken thigh"
+        },
+        "shoppingLabel": {
+          "tr": "kemiksiz tavuk but",
+          "en": "boneless chicken thigh"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "patlıcan",
+          "en": "eggplant"
+        },
+        "shoppingLabel": {
+          "tr": "patlıcan",
+          "en": "eggplant"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "kabak",
+          "en": "zucchini"
+        },
+        "shoppingLabel": {
+          "tr": "kabak",
+          "en": "zucchini"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "patates",
+          "en": "potato"
+        },
+        "shoppingLabel": {
+          "tr": "patates",
+          "en": "potato"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        },
+        "shoppingLabel": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 100,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 55,
+    "calories": 195,
+    "suitableAgeInMonths": 23,
+    "allergicIngredients": [
+      {
+        "tr": "domates",
+        "en": "tomato"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Patlıcan, kabak ve patatesi soyup 1 cm küpler halinde doğrayın; soğanı ince doğrayın, domatesi rendeleyin.",
+        "en": "Peel the eggplant, zucchini and potato and cut into 1 cm cubes; finely chop the onion and grate the tomato."
+      },
+      {
+        "tr": "Tavuğu küçük doğrayıp sebzeler, zeytinyağı ve suyla fırın kabında karıştırın.",
+        "en": "Dice the chicken small and mix with the vegetables, olive oil and water in a baking dish."
+      },
+      {
+        "tr": "Kapağını kapatıp 190 derecede 45 dakika pişirin.",
+        "en": "Cover and bake at 190°C for 45 minutes."
+      },
+      {
+        "tr": "Tavuğun içinin piştiğini kontrol edin, liflerini küçük küçük ayırıp servis edin.",
+        "en": "Check that the chicken is cooked through and shred it finely before serving."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 3 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 3 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/karisik%2Fkarisik_022_1798071953335_1200x675.webp?alt=media&token=b22b80c6-05b2-455c-bd4a-50589cdd3c14"
+  },
+  {
+    "id": "karisik_023",
+    "title": {
+      "tr": "Kuzulu Nohut Yemeği",
+      "en": "Lamb and Chickpea Stew"
+    },
+    "description": {
+      "tr": "Lokum gibi kuzu eti ve ezilen nohutla kış yemeği.",
+      "en": "A winter stew of meltingly soft lamb and tender chickpeas."
+    },
+    "category": 6,
+    "ingredients": [
+      {
+        "amount": 120,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "kuzu kuşbaşı",
+          "en": "diced lamb"
+        },
+        "shoppingLabel": {
+          "tr": "kuzu kuşbaşı",
+          "en": "diced lamb"
+        }
+      },
+      {
+        "amount": 8,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "haşlanmış nohut",
+          "en": "cooked chickpeas"
+        },
+        "shoppingLabel": {
+          "tr": "haşlanmış nohut",
+          "en": "cooked chickpeas"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        },
+        "shoppingLabel": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "havuç",
+          "en": "carrot"
+        },
+        "shoppingLabel": {
+          "tr": "havuç",
+          "en": "carrot"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 400,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 75,
+    "calories": 200,
+    "suitableAgeInMonths": 23,
+    "allergicIngredients": [
+      {
+        "tr": "domates",
+        "en": "tomato"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Kuzu etini çok küçük doğrayıp zeytinyağında ince doğranmış soğanla çevirin.",
+        "en": "Dice the lamb very small and brown it in the olive oil with the finely chopped onion."
+      },
+      {
+        "tr": "Suyu ekleyip et liflerine ayrılana kadar yaklaşık 50 dakika kısık ateşte pişirin.",
+        "en": "Add the water and simmer for about 50 minutes until the meat falls apart."
+      },
+      {
+        "tr": "Rendelenmiş domates, küçük doğranmış havuç ve nohudu ekleyip 15 dakika daha pişirin.",
+        "en": "Add the grated tomato, finely diced carrot and chickpeas and cook for 15 minutes more."
+      },
+      {
+        "tr": "Eti didikleyin, nohutları çatalla ezip servis edin.",
+        "en": "Shred the meat and crush the chickpeas with a fork before serving."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 3 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 3 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/karisik%2Fkarisik_023_1798071957006_1200x675.webp?alt=media&token=944bc5af-622e-4a72-9fde-b19fcf11e9ba"
+  },
+  {
+    "id": "karisik_024",
+    "title": {
+      "tr": "Etli Kuru Fasulye",
+      "en": "White Beans with Lamb"
+    },
+    "description": {
+      "tr": "Pilavın yanına yakışan, acısız ve tuzsuz kuru fasulye.",
+      "en": "Mild, salt-free white bean stew that goes well with rice."
+    },
+    "category": 6,
+    "ingredients": [
+      {
+        "amount": 10,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "haşlanmış kuru fasulye",
+          "en": "cooked white beans"
+        },
+        "shoppingLabel": {
+          "tr": "haşlanmış kuru fasulye",
+          "en": "cooked white beans"
+        }
+      },
+      {
+        "amount": 90,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "kuzu kuşbaşı",
+          "en": "diced lamb"
+        },
+        "shoppingLabel": {
+          "tr": "kuzu kuşbaşı",
+          "en": "diced lamb"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        },
+        "shoppingLabel": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      },
+      {
+        "amount": 0.25,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "kırmızı tatlı biber",
+          "en": "sweet red pepper"
+        },
+        "shoppingLabel": {
+          "tr": "kırmızı tatlı biber",
+          "en": "sweet red pepper"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 350,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 60,
+    "calories": 180,
+    "suitableAgeInMonths": 24,
+    "allergicIngredients": [
+      {
+        "tr": "domates",
+        "en": "tomato"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Küçük doğranmış kuzuyu zeytinyağında ince doğranmış soğanla çevirin.",
+        "en": "Brown the finely diced lamb in the olive oil with the finely chopped onion."
+      },
+      {
+        "tr": "Suyu ekleyip et yumuşayana kadar yaklaşık 40 dakika pişirin.",
+        "en": "Add the water and simmer for about 40 minutes until tender."
+      },
+      {
+        "tr": "Kabuğu soyulup minik doğranmış biberi, rendelenmiş domatesi ve fasulyeyi ekleyip 15 dakika daha pişirin.",
+        "en": "Add the peeled, finely diced pepper, grated tomato and beans and cook for 15 minutes more."
+      },
+      {
+        "tr": "Fasulyeleri kaşıkla hafifçe ezin, eti didikleyip verin.",
+        "en": "Lightly crush the beans with a spoon and shred the meat before serving."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 3 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 3 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/karisik%2Fkarisik_024_1798071959635_1200x675.webp?alt=media&token=a3e8c32a-fdf3-478a-9022-390d5a9714db"
   }
 ]

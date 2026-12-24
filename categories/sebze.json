@@ -1405,5 +1405,732 @@
       }
     ],
     "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/sebze%2Fsebze_020_1785237133587_1200x675.webp?alt=media&token=175f32ab-510a-4343-b2f7-8934b1e6b9f8"
+  },
+  {
+    "id": "sebze_021",
+    "title": {
+      "tr": "Garnitürlü Zeytinyağlı Enginar",
+      "en": "Artichoke with Peas, Carrot and Potato"
+    },
+    "description": {
+      "tr": "Dereotlu, limonlu, ılık yenen yumuşak bir bahar yemeği.",
+      "en": "A soft spring dish with dill and lemon, served warm."
+    },
+    "category": 2,
+    "ingredients": [
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "ayıklanmış enginar",
+          "en": "trimmed artichoke"
+        },
+        "shoppingLabel": {
+          "tr": "ayıklanmış enginar",
+          "en": "trimmed artichoke"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "havuç",
+          "en": "carrot"
+        },
+        "shoppingLabel": {
+          "tr": "havuç",
+          "en": "carrot"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "patates",
+          "en": "potato"
+        },
+        "shoppingLabel": {
+          "tr": "patates",
+          "en": "potato"
+        }
+      },
+      {
+        "amount": 4,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "bezelye",
+          "en": "peas"
+        },
+        "shoppingLabel": {
+          "tr": "bezelye",
+          "en": "peas"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "limon suyu",
+          "en": "lemon juice"
+        },
+        "shoppingLabel": {
+          "tr": "limon suyu",
+          "en": "lemon juice"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "dereotu",
+          "en": "dill"
+        },
+        "shoppingLabel": {
+          "tr": "dereotu",
+          "en": "dill"
+        }
+      },
+      {
+        "amount": 250,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 40,
+    "calories": 210,
+    "suitableAgeInMonths": 20,
+    "allergicIngredients": [],
+    "instructions": [
+      {
+        "tr": "Enginarları küçük parçalara bölün; havuç ve patatesi soyup minik küpler halinde doğrayın.",
+        "en": "Cut the artichokes into small pieces; peel and finely dice the carrot and potato."
+      },
+      {
+        "tr": "Sebzeleri zeytinyağının yarısında 3 dakika çevirin, su ve limon suyunu ekleyin.",
+        "en": "Cook the vegetables in half the olive oil for 3 minutes, then add the water and lemon juice."
+      },
+      {
+        "tr": "Bezelyeyi katıp kapağı kapalı 25 dakika, enginar çatalla dağılana kadar pişirin.",
+        "en": "Add the peas, cover and cook for 25 minutes until the artichoke breaks apart with a fork."
+      },
+      {
+        "tr": "Kalan zeytinyağını ve kıyılmış dereotunu ekleyin, bezelyeleri hafifçe ezip ılık verin.",
+        "en": "Add the remaining olive oil and chopped dill, lightly crush the peas and serve warm."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 2 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 2 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/sebze%2Fsebze_021_1798071979595_1200x675.webp?alt=media&token=0d7649e0-0c0c-4764-9086-db463a68bffb"
+  },
+  {
+    "id": "sebze_022",
+    "title": {
+      "tr": "Pirinçli Havuçlu Zeytinyağlı Pırasa",
+      "en": "Leeks with Rice and Carrot in Olive Oil"
+    },
+    "description": {
+      "tr": "Limonlu, hafif tatlımsı bir kış sebzesi.",
+      "en": "A lemony, gently sweet winter vegetable dish."
+    },
+    "category": 2,
+    "ingredients": [
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "pırasa",
+          "en": "leek"
+        },
+        "shoppingLabel": {
+          "tr": "pırasa",
+          "en": "leek"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "havuç",
+          "en": "carrot"
+        },
+        "shoppingLabel": {
+          "tr": "havuç",
+          "en": "carrot"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pirinç",
+          "en": "rice"
+        },
+        "shoppingLabel": {
+          "tr": "pirinç",
+          "en": "rice"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "çay kaşığı",
+          "en": "tsp"
+        },
+        "baseName": {
+          "tr": "limon suyu",
+          "en": "lemon juice"
+        },
+        "shoppingLabel": {
+          "tr": "limon suyu",
+          "en": "lemon juice"
+        }
+      },
+      {
+        "amount": 250,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 40,
+    "calories": 165,
+    "suitableAgeInMonths": 21,
+    "allergicIngredients": [],
+    "instructions": [
+      {
+        "tr": "Pırasaların beyaz kısmını boyuna yarıp ince doğrayın, iyice yıkayın.",
+        "en": "Halve the white part of the leeks lengthwise, slice thinly and wash well."
+      },
+      {
+        "tr": "Küçük doğranmış havuçla zeytinyağında 5 dakika çevirin.",
+        "en": "Cook with the finely diced carrot in the olive oil for 5 minutes."
+      },
+      {
+        "tr": "Yıkanmış pirinç ve suyu ekleyin, kısık ateşte 25 dakika pişirin.",
+        "en": "Add the rinsed rice and water and simmer for 25 minutes."
+      },
+      {
+        "tr": "Limon suyunu ekleyip ılık verin.",
+        "en": "Stir in the lemon juice and serve warm."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 3 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 3 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/sebze%2Fsebze_022_1798071982208_1200x675.webp?alt=media&token=79c7e86e-07f5-4ad2-8d82-ceee23881f38"
+  },
+  {
+    "id": "sebze_023",
+    "title": {
+      "tr": "İmambayıldı Tadında Fırın Patlıcan",
+      "en": "İmambayıldı-Style Baked Eggplant"
+    },
+    "description": {
+      "tr": "Kabuksuz, yumuşacık patlıcan ve domatesli soğan.",
+      "en": "Silky peeled eggplant with tomato and onion."
+    },
+    "category": 2,
+    "ingredients": [
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "patlıcan",
+          "en": "eggplant"
+        },
+        "shoppingLabel": {
+          "tr": "patlıcan",
+          "en": "eggplant"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        },
+        "shoppingLabel": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        }
+      },
+      {
+        "amount": 0.25,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "kırmızı tatlı biber",
+          "en": "sweet red pepper"
+        },
+        "shoppingLabel": {
+          "tr": "kırmızı tatlı biber",
+          "en": "sweet red pepper"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 80,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 45,
+    "calories": 165,
+    "suitableAgeInMonths": 22,
+    "allergicIngredients": [
+      {
+        "tr": "domates",
+        "en": "tomato"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Patlıcanı soyup kalın dilimleyin, zeytinyağının yarısını sürüp 200 derecede 20 dakika fırınlayın.",
+        "en": "Peel and thickly slice the eggplant, brush with half the olive oil and bake at 200°C for 20 minutes."
+      },
+      {
+        "tr": "Soğanı ve kabuğu soyulmuş biberi çok ince doğrayıp kalan yağda iyice yumuşatın.",
+        "en": "Finely chop the onion and peeled pepper and cook in the remaining oil until very soft."
+      },
+      {
+        "tr": "Rendelenmiş domatesi ekleyip 5 dakika pişirin.",
+        "en": "Add the grated tomato and cook for 5 minutes."
+      },
+      {
+        "tr": "Harcı patlıcanların üzerine yayın, suyu ekleyip 15 dakika daha fırınlayın.",
+        "en": "Spread over the eggplant, add the water and bake for 15 minutes more."
+      },
+      {
+        "tr": "Küçük parçalara bölüp ılık verin.",
+        "en": "Cut into small pieces and serve warm."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 2 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 2 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/sebze%2Fsebze_023_1798071985875_1200x675.webp?alt=media&token=3124ae25-462a-4d1a-8681-29365f5bc7e0"
+  },
+  {
+    "id": "sebze_024",
+    "title": {
+      "tr": "Zeytinyağlı Barbunya",
+      "en": "Borlotti Beans in Olive Oil"
+    },
+    "description": {
+      "tr": "Havuçlu, patatesli, kaşıkla ezilen baklagil yemeği.",
+      "en": "A soft bean dish with carrot and potato."
+    },
+    "category": 2,
+    "ingredients": [
+      {
+        "amount": 10,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "haşlanmış barbunya",
+          "en": "cooked borlotti beans"
+        },
+        "shoppingLabel": {
+          "tr": "haşlanmış barbunya",
+          "en": "cooked borlotti beans"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "havuç",
+          "en": "carrot"
+        },
+        "shoppingLabel": {
+          "tr": "havuç",
+          "en": "carrot"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "patates",
+          "en": "potato"
+        },
+        "shoppingLabel": {
+          "tr": "patates",
+          "en": "potato"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        },
+        "shoppingLabel": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 200,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 30,
+    "calories": 180,
+    "suitableAgeInMonths": 23,
+    "allergicIngredients": [
+      {
+        "tr": "domates",
+        "en": "tomato"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "İnce doğranmış soğanı zeytinyağında yumuşatın.",
+        "en": "Soften the finely chopped onion in the olive oil."
+      },
+      {
+        "tr": "Küçük doğranmış havuç ve patatesi, rendelenmiş domatesi ve suyu ekleyip 15 dakika pişirin.",
+        "en": "Add the finely diced carrot and potato, grated tomato and water and cook for 15 minutes."
+      },
+      {
+        "tr": "Barbunyayı ekleyip 10 dakika daha pişirin.",
+        "en": "Add the beans and cook for 10 minutes more."
+      },
+      {
+        "tr": "Taneleri kaşıkla hafifçe ezip ılık servis edin.",
+        "en": "Lightly crush the beans with a spoon and serve warm."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 3 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 3 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/sebze%2Fsebze_024_1798071988286_1200x675.webp?alt=media&token=629d90c0-2a0b-47eb-a8f8-62af98fd59cf"
+  },
+  {
+    "id": "sebze_025",
+    "title": {
+      "tr": "Bulgurlu Domatesli Kapuska",
+      "en": "Cabbage Stew with Bulgur and Tomato"
+    },
+    "description": {
+      "tr": "İnce kıyılmış lahanayla sulu ve yumuşak bir tencere.",
+      "en": "A soft, saucy pot of finely shredded cabbage."
+    },
+    "category": 2,
+    "ingredients": [
+      {
+        "amount": 200,
+        "unit": {
+          "tr": "g",
+          "en": "g"
+        },
+        "baseName": {
+          "tr": "beyaz lahana",
+          "en": "white cabbage"
+        },
+        "shoppingLabel": {
+          "tr": "beyaz lahana",
+          "en": "white cabbage"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "pilavlık bulgur",
+          "en": "coarse bulgur"
+        },
+        "shoppingLabel": {
+          "tr": "pilavlık bulgur",
+          "en": "coarse bulgur"
+        }
+      },
+      {
+        "amount": 0.5,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        },
+        "shoppingLabel": {
+          "tr": "küçük soğan",
+          "en": "small onion"
+        }
+      },
+      {
+        "amount": 1,
+        "unit": {
+          "tr": "adet",
+          "en": "piece"
+        },
+        "baseName": {
+          "tr": "domates",
+          "en": "tomato"
+        },
+        "shoppingLabel": {
+          "tr": "domates",
+          "en": "tomato"
+        }
+      },
+      {
+        "amount": 2,
+        "unit": {
+          "tr": "yemek kaşığı",
+          "en": "tbsp"
+        },
+        "baseName": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        },
+        "shoppingLabel": {
+          "tr": "zeytinyağı",
+          "en": "olive oil"
+        }
+      },
+      {
+        "amount": 300,
+        "unit": {
+          "tr": "ml",
+          "en": "ml"
+        },
+        "baseName": {
+          "tr": "su",
+          "en": "water"
+        },
+        "shoppingLabel": {
+          "tr": "su",
+          "en": "water"
+        }
+      }
+    ],
+    "preparationTime": 35,
+    "calories": 195,
+    "suitableAgeInMonths": 24,
+    "allergicIngredients": [
+      {
+        "tr": "buğday",
+        "en": "wheat"
+      },
+      {
+        "tr": "gluten",
+        "en": "gluten"
+      },
+      {
+        "tr": "domates",
+        "en": "tomato"
+      }
+    ],
+    "instructions": [
+      {
+        "tr": "Lahananın kalın damarlarını çıkarıp çok ince kıyın.",
+        "en": "Remove the thick ribs from the cabbage and shred it very finely."
+      },
+      {
+        "tr": "İnce doğranmış soğanı zeytinyağında yumuşatın, lahanayı ekleyip 5 dakika çevirin.",
+        "en": "Soften the finely chopped onion in the olive oil, add the cabbage and cook for 5 minutes."
+      },
+      {
+        "tr": "Rendelenmiş domates, yıkanmış bulgur ve suyu ekleyin.",
+        "en": "Add the grated tomato, rinsed bulgur and water."
+      },
+      {
+        "tr": "Kapağı kapalı 25 dakika, lahana iyice yumuşayana kadar pişirin.",
+        "en": "Cover and cook for 25 minutes until the cabbage is very soft."
+      },
+      {
+        "tr": "Bu ölçüden yaklaşık 2 bebek porsiyonu çıkar; kalori değeri tek porsiyon içindir.",
+        "en": "Makes about 2 toddler portions; the calorie value is for one portion."
+      }
+    ],
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/bebeks-44765.firebasestorage.app/o/sebze%2Fsebze_025_1798071990762_1200x675.webp?alt=media&token=0403adf6-f48d-4ce6-a1ef-410ff22eae18"
   }
 ]
